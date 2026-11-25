@@ -1,0 +1,44 @@
+# Dar es Salaam Land Cover Classification
+
+## Overview
+
+This project applies two complementary approaches to land cover classification in Google Earth Engine (GEE): sub-pixel spectral unmixing and object-based image analysis (OBIA). Landsat 8 (Level 2) surface reflectance imagery was processed with reflectance scaling, cloud-cover filtering, and median compositing, then clipped to a study area in Dar es Salaam, Tanzania.
+
+Spectral unmixing was used to estimate the proportion of urban, vegetation, and water cover within each pixel, followed by hard classification by selecting each pixel's dominant fraction. For the OBIA approach, the same imagery was segmented with the SNIC algorithm, grouping pixels into objects by spectral and spatial similarity, then classified using CART (Classification and Regression Tree) with polygon training data. Both approaches resolve the scene into three classes — urban (red), vegetation (green), and water (blue) — consistent with the general spatial layout of the study area.
+
+## Results
+
+![Fractions: water, urban, vegetation](img/Fractions.png){width="70%"}
+
+![Hard classification](img/Hard_classification.png){width="70%"}
+
+The pixel-based and object-based approaches produce visibly different outputs. Spectral unmixing yields a smooth, continuous fraction surface that reflects the heterogeneous land cover typical of a city like Dar es Salaam. Reducing this to hard classification simplifies that continuous information into discrete classes, producing a more fragmented, "salt-and-pepper" pattern.
+
+![Segmented image](img/Segmented_image.png){width="70%"}
+
+![OBIA classification](img/Obia_classification.png){width="70%"}
+
+SNIC segmentation groups pixels into more spatially coherent objects, though the segments remain somewhat grid-like rather than following natural landscape boundaries. In the resulting OBIA classification, urban land cover is concentrated in the city centre, vegetation dominates the suburbs, and water is distributed along the coast and in inland water bodies. Some misclassification persists — vegetated areas occasionally classified as urban and vice versa — reflecting limits in spectral separability and training-data quality.
+
+The OBIA approach reduces noise relative to pixel-based classification, but its output quality depends heavily on segmentation parameters and the number and distribution of training samples. Overly coarse segmentation produces blocks that poorly represent actual object shapes, and a limited, narrow set of training polygons constrains the classifier's ability to separate spectrally similar classes. Using only three classes (urban, vegetation, water) is also a simplification; adding classes such as bare soil or informal settlements would better capture the complexity of a rapidly urbanising city.
+
+## Limitations
+
+1. Landsat 8's 30 m spatial resolution produces many mixed pixels in complex urban areas, limiting accuracy at both the sub-pixel and OBIA stages.
+2. Manually selected, limited training data can introduce classification bias — non-representative or overly small polygons reduce the classifier's ability to capture true spectral variation.
+3. Errors in training-area selection (e.g. impure/non-homogeneous polygons) can further degrade model accuracy.
+4. GEE's computational limits (memory constraints) forced some workflow simplifications, such as restricting SNIC to a small number of bands, which can reduce classification performance.
+
+## Supporting Literature
+
+Foody (2004) highlights the value of sub-pixel methods for addressing the mixed-pixel problem, using spectral unmixing to produce continuous fractions rather than discrete classes — the same approach applied here, decomposing each pixel into urban, vegetation, and water components. Converting these continuous fractions to hard classification discards some of that information, since within-pixel variation is no longer represented. Matarira et al. (2023) implement a more complex OBIA workflow by combining Sentinel-1, Sentinel-2, and PlanetScope data, achieving higher accuracy and finer spatial detail — particularly for mapping informal settlements — than the single-sensor (Landsat 8) approach used here. This suggests that while the OBIA concept applied in this project aligns with current research, its performance remains constrained by the resolution and complexity of the input data.
+
+## Applications
+
+These methods have clear applications in urban planning, land-use change monitoring, and informal settlement detection, where combining sub-pixel and object-based approaches can improve mapping accuracy in heterogeneous, rapidly changing urban areas. Natural extensions include incorporating higher-resolution data (e.g. Sentinel-2 or PlanetScope), adding texture and vegetation-index features, and applying more sophisticated classifiers such as Random Forest or deep learning — with potential integration into spatial planning and disaster-mitigation workflows.
+
+## References
+
+Foody, G.M., 2004. Sub-Pixel Methods in Remote Sensing, in: Jong, S.M.D., Meer, F.D.V. der (Eds.), Remote Sensing Image Analysis: Including The Spatial Domain, Remote Sensing and Digital Image Processing. Springer Netherlands, Dordrecht, pp. 37–49.
+
+Matarira, D., Mutanga, O., Naidu, M., Vizzari, M., 2023. Object-Based Informal Settlement Mapping in Google Earth Engine Using the Integration of Sentinel-1, Sentinel-2, and PlanetScope Satellite Data. Land 12, 99.

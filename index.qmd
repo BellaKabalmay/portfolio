@@ -1,0 +1,15 @@
+# About
+
+Geological engineer turned GIS and remote sensing analyst, working at the intersection of spatial data, urban systems, and socioeconomic analysis. Experienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatial workflows, with a background spanning geohazard mapping in Indonesia and urban climate analysis abroad.
+
+This site collects three projects that reflect that range:
+
+- **[MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County](dissertation.qmd)** — a decomposition analysis of how urban form explains the relationship between heat exposure and socioeconomic status.
+- **[Jakarta Land Surface Temperature & Heat Index Analysis](week8-9.qmd)** — single-date and multi-year (MODIS, 2023) temperature mapping of Central Jakarta, linked to urban heat island and heat-justice literature.
+- **[Dar es Salaam Land Cover Classification](week7.qmd)** — sub-pixel spectral unmixing and object-based image classification (SNIC segmentation, CART) in Google Earth Engine.
+
+## Contact
+
+- Email: [kabalmaybella@gmail.com](mailto:kabalmaybella@gmail.com)
+- LinkedIn: [linkedin.com/in/bella-kabalmay-577565152](https://www.linkedin.com/in/bella-kabalmay-577565152/)
+- GitHub: [github.com/BellaKabalmay](https://github.com/BellaKabalmay)

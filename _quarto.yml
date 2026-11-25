@@ -1,0 +1,24 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Bella Chyntia Kabalmay — GIS & Remote Sensing Portfolio"
+  author: "Bella Chyntia Kabalmay"
+  chapters:
+    - index.qmd
+    - dissertation.qmd
+    - week8-9.qmd
+    - week7.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles-book.css
+    documentclass: scrreprt
+    number-sections: false
+
+editor: visual
+
