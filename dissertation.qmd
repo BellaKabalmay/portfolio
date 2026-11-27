@@ -1,7 +1,52 @@
 # MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County
 
-*This page is a placeholder — content pending.*
+**To What Extent Does Urban Form Explain the Relationship Between Heat Exposure and Socioeconomic Status? A Decomposition Analysis of Miami-Dade County, Florida**
 
-**Working title:** To What Extent Does Urban Form Explain the Relationship Between Heat Exposure and Socioeconomic Status? A Decomposition Analysis of Miami-Dade County, Florida.
+MSc Urban Spatial Science, University College London (UCL CASA), 2025–2026
 
-**MSc Urban Spatial Science, University College London (UCL CASA), 2025–2026**
+## Overview
+
+Urban heat islands and socioeconomic disparities in heat exposure are each well documented separately, but the physical mechanism connecting them is rarely quantified. This dissertation asks to what extent urban form, vegetation greenness, green space, impervious surface, and building density, explains the gap in heat exposure between high- and low-income neighbourhoods in Miami-Dade County, Florida.
+
+Using 697 census tracts, Landsat-derived land surface temperature (LST), and income data from the CDC/ATSDR Social Vulnerability Index, the analysis proceeds through descriptive analysis, a significance test, income-stratified regression, and Blinder-Oaxaca decomposition, a statistical method borrowed from labour economics that splits a gap between two groups into how much is explained by differing levels of a characteristic, versus how much is explained by that characteristic having a different effect depending on the group.
+
+## Key finding
+
+Low-income census tracts in Miami-Dade run **1.97°C hotter** on average than high-income tracts (p < 2.2e-16). Urban form accounts for almost the entire gap, split nearly evenly between two distinct mechanisms:
+
+- **48.6%** because low-income tracts simply have worse physical conditions on average, driven overwhelmingly by impervious surface coverage
+- **51.4%** because the same physical conditions produce a different heat outcome depending on income group, driven overwhelmingly by building density
+
+In other words, low-income neighbourhoods are not just more paved over, the same amount of built-up density also heats them more than it heats wealthier neighbourhoods, pointing toward differences in construction materials, shading, or thermal admittance as likely explanations.
+
+::: {layout-ncol="2"}
+![Land surface temperature by census tract](img/dissertation_map_lst.png){group="diss"}
+
+![Income classification by census tract](img/dissertation_map_income.png){group="diss"}
+:::
+
+The highest temperatures cluster in the dense, heavily paved urban corridor running north to central Miami-Dade, the same area where low-income tracts are concentrated.
+
+![Summer mean LST by income group](img/dissertation_fig_boxplot.png){width="75%"}
+
+A Welch two-sample t-test confirms the gap is statistically robust: low-income tracts average 42.52°C compared to 40.55°C for high-income tracts.
+
+![Mean LST versus building density, by income group](img/dissertation_fig_scatter.png){width="75%"}
+
+At the same level of building density, low-income tracts run measurably hotter, the steeper red line shows that density translates into more heat in low-income areas than in high-income ones.
+
+![Blinder-Oaxaca decomposition of the LST gap, by variable](img/dissertation_fig_decomposition.png){width="75%"}
+
+Impervious surface (green bars) drives the composition gap; building density (red bars) drives the structural gap, together they account for nearly the entire 1.97°C difference.
+
+## Implications
+
+Because impervious surface drives the composition gap, reducing paved surface coverage in the most heat-exposed, lowest-income tracts is the intervention most directly supported by this evidence. Because building density drives the structural gap, interventions aimed at *how* densely built neighbourhoods are constructed, building materials, roofing, shading, are likely to yield more heat reduction per unit of density in low-income areas specifically than the same measure applied uniformly. These findings offer a concrete, tract-level input to Miami-Dade County's own Extreme Heat Action Plan, moving the question from *whether* poorer neighbourhoods are hotter to specifically *how much* of that pattern is attributable to physical form, and *which* elements of urban form matter most.
+
+## Methods in brief
+
+- **Data**: Landsat 8/9 (Google Earth Engine) for land surface temperature and NDVI; NLCD for impervious surface; OpenStreetMap for building footprints and green space; CDC/ATSDR Social Vulnerability Index for income classification
+- **Sample**: 697 census tracts, split at the median into Low-Income (n=349) and High-Income (n=348) groups
+- **Analysis**: descriptive and spatial analysis → Welch's t-test → income-stratified OLS regression → Blinder-Oaxaca twofold decomposition (Reimers weighting)
+
+*Full R/Google Earth Engine analysis code available on request.*
