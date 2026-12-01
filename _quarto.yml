@@ -10,6 +10,7 @@ book:
     - dissertation.qmd
     - week8-9.qmd
     - week7.qmd
+    - tanimbar.qmd
 
 format:
   html:

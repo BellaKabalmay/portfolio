@@ -13,7 +13,7 @@
 </div>
 ```
 
-Experienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatial workflows. This site collects three projects that reflect that range:
+Experienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatial workflows. This site collects a range of projects that reflect that background:
 
 ```{=html}
 <div class="project-grid">
@@ -39,6 +39,14 @@ Experienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatia
       <div class="project-kicker">Google Earth Engine</div>
       <div class="project-title">Dar es Salaam Land Cover Classification</div>
       <p class="project-desc">Sub-pixel spectral unmixing and object-based image classification (SNIC segmentation, CART).</p>
+    </div>
+  </a>
+  <a class="project-card" href="tanimbar.html">
+    <img class="project-thumb" src="img/tanimbar_landcover_map.png" alt="Kepulauan Tanimbar land cover map">
+    <div class="project-body">
+      <div class="project-kicker">Google Earth Engine</div>
+      <div class="project-title">Kepulauan Tanimbar Land Cover Analysis</div>
+      <p class="project-desc">Island-group land cover mapping with ESA WorldCover 2021, published as an interactive GEE App.</p>
     </div>
   </a>
 </div>
