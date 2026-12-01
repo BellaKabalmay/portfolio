@@ -2,14 +2,14 @@
 
 ## Overview
 
-Two complementary land cover classification approaches, sub-pixel spectral unmixing and object-based image analysis (OBIA), applied to Landsat 8 imagery of Dar es Salaam, Tanzania, in Google Earth Engine. Both resolve the scene into three classes: urban, vegetation, and water.
+Two complementary land cover classification approaches, sub-pixel spectral unmixing and object-based image analysis (OBIA), applied to Landsat 8 imagery of Dar es Salaam, Tanzania, in Google Earth Engine. Both resolve the scene into three classes: urban, vegetation, and water, with OBIA additionally validated against an independent set of held-out test polygons.
 
 ## Key Findings
 
 ::: {.key-finding}
-- The two methods agree on the broad pattern, urban concentrated in the city centre, vegetation in the suburbs, water along the coast, but disagree on texture: spectral unmixing preserves gradual transitions, while OBIA produces cleaner, more coherent objects.
-- **OBIA visibly reduces the "salt-and-pepper" noise** that comes from naive hard classification, at the cost of depending heavily on segmentation parameters and training-sample quality.
-- Accuracy for both approaches is constrained less by the method and more by input resolution (Landsat 8, 30 m) and training-data quality, consistent with the wider remote-sensing literature.
+- Across **~1,633 km²** of Dar es Salaam, hard classification splits the scene into **59.3% vegetation, 37.4% urban, and 3.3% water**, while OBIA yields a markedly different composition (**46.1% / 34.2% / 19.8%**); the two methods agree on only **56.4%** of pixels.
+- Tested against an independent set of validation polygons, OBIA reaches **82.8% overall accuracy** (Kappa 0.59): urban is classified with 100% accuracy, but **71% of true vegetation samples are misclassified as water**, a systematic confusion driven by spectral similarity between shadowed/dense canopy and water in the bands used for segmentation.
+- This confusion is visible on the map itself: OBIA's water class extends inland into areas with no real water body, confirming the accuracy assessment rather than contradicting it.
 :::
 
 ## Results
@@ -28,16 +28,37 @@ Spectral unmixing (left) yields a smooth, continuous fraction surface; reducing 
 ![OBIA classification](img/Obia_classification.png){group="darB"}
 :::
 
-SNIC segmentation (left) groups pixels into coherent objects; the resulting OBIA classification (right) concentrates urban cover in the centre, vegetation in the suburbs, and water along the coast, with some residual misclassification between spectrally similar classes.
+SNIC segmentation (left) groups pixels into coherent objects; the resulting OBIA classification (right) visibly over-predicts water (blue) inland, well beyond the coastline, consistent with the vegetation-to-water confusion found in the accuracy assessment below.
+
+![Land cover composition by method: hard classification vs. OBIA](img/dar_comparison_chart.png){width="85%"}
+
+OBIA's water class is nearly six times larger than hard classification's (19.8% vs. 3.3%), almost entirely at the expense of vegetation.
+
+**Area by class and method**
+
+| Class | Hard classification | OBIA |
+|---|---|---|
+| Urban | 37.4% | 34.2% |
+| Vegetation | 59.3% | 46.1% |
+| Water | 3.3% | 19.8% |
+
+**OBIA confusion matrix** (test polygons, pixel counts)
+
+| Actual \\ Predicted | Urban | Vegetation | Water |
+|---|---|---|---|
+| Urban | 17,890 | 0 | 0 |
+| Vegetation | 0 | 1,194 | 2,877 |
+| Water | 34 | 1,264 | 953 |
 
 ## Implications
 
-Landsat 8's 30 m resolution produces mixed pixels in complex urban areas, and output quality for both methods depends heavily on training-data size and representativeness, limitations shared across the wider sub-pixel/OBIA literature. Even so, these methods have clear practical value for urban planning, land-use change monitoring, and informal settlement detection. In a fast-growing city like Dar es Salaam, where formal land records often lag behind actual development, this kind of satellite-based classification offers a low-cost way to keep land cover maps current between official surveys.
+Landsat 8's 30 m resolution produces mixed pixels in complex urban areas, and the accuracy assessment shows this concretely: training-sample quality and class separability directly limit OBIA's reliability, particularly between spectrally similar classes like dense vegetation and water. Even so, with urban classified at 100% accuracy and an overall accuracy of 82.8%, these methods retain clear practical value for urban planning, land-use change monitoring, and informal settlement detection, provided users are aware of which classes are reliable and which are not. In a fast-growing city like Dar es Salaam, where formal land records often lag behind actual development, this kind of satellite-based classification, with its limitations now quantified rather than assumed, offers a defensible, low-cost way to keep land cover maps current between official surveys.
 
 ## Methods in brief
 
 - **Data**: Landsat 8 Level 2 surface reflectance, cloud-filtered and median-composited
-- **Method**: spectral unmixing → hard classification (pixel-based); SNIC segmentation → CART classification with polygon training data (object-based, OBIA)
-- **Key caveat**: only 3 classes used (urban, vegetation, water); GEE's computational limits constrained segmentation inputs
+- **Method**: spectral unmixing → hard classification (pixel-based); SNIC segmentation → CART classification with polygon training data (object-based, OBIA), validated against an independent held-out set of test polygons
+- **Accuracy**: 82.8% overall accuracy, Kappa 0.59 (OBIA, test-polygon validation)
+- **Key caveat**: only 3 classes used (urban, vegetation, water); vegetation-water confusion is the dominant error source
 
 *Full Google Earth Engine code available on request.*
