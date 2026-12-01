@@ -2,9 +2,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Bella Chyntia Kabalmay — GIS & Remote Sensing Portfolio",
+    "title": "Bella Chyntia Kabalmay: GIS & Remote Sensing Portfolio",
     "section": "",
-    "text": "About\nGeological engineer turned GIS and remote sensing analyst, working at the intersection of spatial data, urban systems, and socioeconomic analysis. Experienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatial workflows, with a background spanning geohazard mapping in Indonesia and urban climate analysis abroad.\nThis site collects three projects that reflect that range:",
+    "text": "About\nExperienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatial workflows. This site collects three projects that reflect that range:",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>About</span>"
     ]
@@ -12,9 +12,9 @@
   {
     "objectID": "index.html#contact",
     "href": "index.html#contact",
-    "title": "Bella Chyntia Kabalmay — GIS & Remote Sensing Portfolio",
+    "title": "Bella Chyntia Kabalmay: GIS & Remote Sensing Portfolio",
     "section": "Contact",
-    "text": "Contact\n\nEmail: kabalmaybella@gmail.com\nLinkedIn: linkedin.com/in/bella-kabalmay-577565152\nGitHub: github.com/BellaKabalmay",
+    "text": "Contact\n\nEmail: kabalmaybella@gmail.com\nLinkedIn: linkedin.com/in/bella-kabalmay-577565152",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>About</span>"
     ]
@@ -27,116 +27,6 @@
     "text": "Overview\nUrban heat islands and socioeconomic disparities in heat exposure are each well documented separately, but the physical mechanism connecting them is rarely quantified. This dissertation asks to what extent urban form, vegetation greenness, green space, impervious surface, and building density, explains the gap in heat exposure between high- and low-income neighbourhoods in Miami-Dade County, Florida.\nUsing 697 census tracts, Landsat-derived land surface temperature (LST), and income data from the CDC/ATSDR Social Vulnerability Index, the analysis proceeds through descriptive analysis, a significance test, income-stratified regression, and Blinder-Oaxaca decomposition, a statistical method borrowed from labour economics that splits a gap between two groups into how much is explained by differing levels of a characteristic, versus how much is explained by that characteristic having a different effect depending on the group.",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County</span>"
-    ]
-  },
-  {
-    "objectID": "week8-9.html",
-    "href": "week8-9.html",
-    "title": "Jakarta Land Surface Temperature & Heat Index Analysis",
-    "section": "",
-    "text": "Overview\nThis project uses satellite thermal data to analyse land surface temperature (LST) and urban heat distribution in Central Jakarta, in two stages: a single-date heat index map from Landsat 8, and a multi-year (2023) time series built from MODIS Terra and Aqua data.",
-    "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jakarta Land Surface Temperature & Heat Index Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "week8-9.html#part-1-landsat-8-heat-index",
-    "href": "week8-9.html#part-1-landsat-8-heat-index",
-    "title": "Jakarta Land Surface Temperature & Heat Index Analysis",
-    "section": "Part 1: Landsat 8 Heat Index",
-    "text": "Part 1: Landsat 8 Heat Index\n\nMethod\nLandsat 8 imagery was converted from Kelvin to Celsius, averaged to derive mean surface temperature, and analysed spatially on a grid. The main outputs are an average temperature map and a percentile-based heat index map classifying temperatures into five categories — a relative rather than absolute measure of heat, useful for identifying hotspots within the local context of Central Jakarta.\n\n\nResults\n\n\n\nHeat index, Central Jakarta\n\n\nThe heat index map shows clear spatial variation in surface temperature across Central Jakarta. The highest values (dark red) are concentrated in the eastern and northern parts of the study area, while lower values cluster in the central and western parts. This pattern is consistent with high building density, intense urban activity, and a dominance of impermeable surfaces (asphalt, concrete) that absorb and retain heat; areas with comparatively lower temperatures likely benefit from vegetation, open space, or better air circulation. Since the analysis does not directly incorporate land-cover data such as NDVI, this interpretation remains indicative rather than causal — but the overall pattern is consistent with the urban heat island effect, in which temperature varies with land use and development intensity.\n\n\nLimitations\nThe number of usable Landsat scenes was limited by cloud-cover filtering, so the temperature representation may not be fully stable across time. Landsat’s 30 m resolution may also be too coarse to capture microscale variation in highly heterogeneous urban environments. The analysis does not directly model causal factors such as vegetation, building density, or human activity; without additional data (e.g. NDVI, land use), the interpretation remains inferential, and ideally would be combined with other datasets for a fuller picture.\n\n\nSupporting Literature\nWilson (2020) shows that urban heat distribution is shaped not only by physical factors but by social history — areas affected by historical redlining tend to run hotter due to decades of under-investment in green space and infrastructure. This reframes temperature mapping as a question of social equity as much as environment: Central Jakarta’s high-heat-index areas likely also share characteristics of density and vegetation scarcity, even in a different social and historical context. Klinenberg (1999), studying the 1995 Chicago heat wave, argues that the impact of extreme heat is mediated by social factors such as isolation and economic condition — heat as a “social disaster,” not only a natural one. Together, these studies suggest that remote-sensing-based heat mapping is most useful when it feeds into a broader analysis that connects physical exposure to social and policy outcomes, rather than stopping at the map itself.",
-    "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jakarta Land Surface Temperature & Heat Index Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "week8-9.html#part-2-modis-time-series-2023",
-    "href": "week8-9.html#part-2-modis-time-series-2023",
-    "title": "Jakarta Land Surface Temperature & Heat Index Analysis",
-    "section": "Part 2: MODIS Time Series (2023)",
-    "text": "Part 2: MODIS Time Series (2023)\n\nMethod\nBuilding on the single-date analysis, this stage uses MODIS Terra and Aqua imagery to construct a full-year (2023) LST time series for Central Jakarta, applying mean and standard deviation statistics to characterise temporal dynamics rather than relying on a single snapshot.\n\n\nResults\n\n\n\nTime series chart\n\n\n\n\n\nLST variability\n\n\n\n\n\nMean LST, 2023\n\n\nCentral Jakarta shows consistently higher temperatures than its surrounding areas across 2023, with distinct spatial variation in both mean temperature and variability. MODIS’s coarser resolution (1 km) is effective for capturing general, city-scale temperature patterns but is less able to resolve fine-grained differences — for example, between small green spaces and adjacent dense built-up areas — than Landsat-based analysis. Mean and standard deviation provide a useful first look at temporal dynamics, but do not test the statistical significance of observed changes in the way a more rigorous method, such as a t-test-based SAR change-detection approach, would.\n\n\nLimitations\nMODIS’s 1 km spatial resolution limits detection of small-scale intra-urban detail, in contrast to Landsat’s higher spatial but lower temporal resolution. The statistical approach used here (mean, standard deviation) does not explicitly test the significance of detected changes, so differences observed are not necessarily statistically significant. Atmospheric conditions, humidity, and cloud cover can also affect sensor-measured temperature values, so results should be interpreted with that in mind.\n\n\nSupporting Literature\nCanty (2020) describes SAR-based change detection using multi-temporal statistical analysis of backscatter values, which can identify significant change more robustly than simple descriptive statistics. Zhuang et al. (2019) similarly show that log-ratio and ratio methods in SAR change detection are sensitive to threshold choice and typically require independent validation (e.g. ROC curves). The approach used in this project — mean and standard deviation of LST — is a simpler, more accessible version of the same underlying principle: using multi-temporal data to characterise change. It could be extended toward the more rigorous statistical testing used in SAR-based change detection.",
-    "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jakarta Land Surface Temperature & Heat Index Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "week8-9.html#applications",
-    "href": "week8-9.html#applications",
-    "title": "Jakarta Land Surface Temperature & Heat Index Analysis",
-    "section": "Applications",
-    "text": "Applications\nCombining single-date heat index mapping with multi-year temperature time series supports urban planning use cases such as identifying priority areas for green space investment or heat-mitigation measures, and can feed into local climate policy evaluation. Natural next steps include integrating higher-resolution data (e.g. combining Landsat and MODIS for a better spatial/temporal trade-off), incorporating NDVI or land-use data to move from inferential to more causal interpretation, and applying more rigorous statistical or machine-learning methods to change detection.",
-    "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jakarta Land Surface Temperature & Heat Index Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "week8-9.html#references",
-    "href": "week8-9.html#references",
-    "title": "Jakarta Land Surface Temperature & Heat Index Analysis",
-    "section": "References",
-    "text": "References\nCanty, M.J. (2020) Image analysis, classification and change detection in remote sensing: with algorithms for ENVI/IDL and Python. 3rd edn. Boca Raton: CRC Press.\nKlinenberg, E., 1999. Denaturalizing Disaster: A Social Autopsy of the 1995 Chicago Heat Wave. Theory and Society 28, 239–295.\nWilson, B., 2020. Urban Heat Management and the Legacy of Redlining. Journal of the American Planning Association 86, 443–457.\nZhuang, H., Deng, K., Fan, H. and Yu, Y. (2019) ‘A comprehensive evaluation of change detection methods for SAR images’, Remote Sensing, 11(3), pp. 1–20.",
-    "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jakarta Land Surface Temperature & Heat Index Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "week7.html",
-    "href": "week7.html",
-    "title": "Dar es Salaam Land Cover Classification",
-    "section": "",
-    "text": "Overview\nThis project applies two complementary approaches to land cover classification in Google Earth Engine (GEE): sub-pixel spectral unmixing and object-based image analysis (OBIA). Landsat 8 (Level 2) surface reflectance imagery was processed with reflectance scaling, cloud-cover filtering, and median compositing, then clipped to a study area in Dar es Salaam, Tanzania.\nSpectral unmixing was used to estimate the proportion of urban, vegetation, and water cover within each pixel, followed by hard classification by selecting each pixel’s dominant fraction. For the OBIA approach, the same imagery was segmented with the SNIC algorithm, grouping pixels into objects by spectral and spatial similarity, then classified using CART (Classification and Regression Tree) with polygon training data. Both approaches resolve the scene into three classes — urban (red), vegetation (green), and water (blue) — consistent with the general spatial layout of the study area.",
-    "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
-    ]
-  },
-  {
-    "objectID": "week7.html#results",
-    "href": "week7.html#results",
-    "title": "Dar es Salaam Land Cover Classification",
-    "section": "Results",
-    "text": "Results\n\n\n\nFractions: water, urban, vegetation\n\n\n\n\n\nHard classification\n\n\nThe pixel-based and object-based approaches produce visibly different outputs. Spectral unmixing yields a smooth, continuous fraction surface that reflects the heterogeneous land cover typical of a city like Dar es Salaam. Reducing this to hard classification simplifies that continuous information into discrete classes, producing a more fragmented, “salt-and-pepper” pattern.\n\n\n\nSegmented image\n\n\n\n\n\nOBIA classification\n\n\nSNIC segmentation groups pixels into more spatially coherent objects, though the segments remain somewhat grid-like rather than following natural landscape boundaries. In the resulting OBIA classification, urban land cover is concentrated in the city centre, vegetation dominates the suburbs, and water is distributed along the coast and in inland water bodies. Some misclassification persists — vegetated areas occasionally classified as urban and vice versa — reflecting limits in spectral separability and training-data quality.\nThe OBIA approach reduces noise relative to pixel-based classification, but its output quality depends heavily on segmentation parameters and the number and distribution of training samples. Overly coarse segmentation produces blocks that poorly represent actual object shapes, and a limited, narrow set of training polygons constrains the classifier’s ability to separate spectrally similar classes. Using only three classes (urban, vegetation, water) is also a simplification; adding classes such as bare soil or informal settlements would better capture the complexity of a rapidly urbanising city.",
-    "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
-    ]
-  },
-  {
-    "objectID": "week7.html#limitations",
-    "href": "week7.html#limitations",
-    "title": "Dar es Salaam Land Cover Classification",
-    "section": "Limitations",
-    "text": "Limitations\n\nLandsat 8’s 30 m spatial resolution produces many mixed pixels in complex urban areas, limiting accuracy at both the sub-pixel and OBIA stages.\nManually selected, limited training data can introduce classification bias — non-representative or overly small polygons reduce the classifier’s ability to capture true spectral variation.\nErrors in training-area selection (e.g. impure/non-homogeneous polygons) can further degrade model accuracy.\nGEE’s computational limits (memory constraints) forced some workflow simplifications, such as restricting SNIC to a small number of bands, which can reduce classification performance.",
-    "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
-    ]
-  },
-  {
-    "objectID": "week7.html#supporting-literature",
-    "href": "week7.html#supporting-literature",
-    "title": "Dar es Salaam Land Cover Classification",
-    "section": "Supporting Literature",
-    "text": "Supporting Literature\nFoody (2004) highlights the value of sub-pixel methods for addressing the mixed-pixel problem, using spectral unmixing to produce continuous fractions rather than discrete classes — the same approach applied here, decomposing each pixel into urban, vegetation, and water components. Converting these continuous fractions to hard classification discards some of that information, since within-pixel variation is no longer represented. Matarira et al. (2023) implement a more complex OBIA workflow by combining Sentinel-1, Sentinel-2, and PlanetScope data, achieving higher accuracy and finer spatial detail — particularly for mapping informal settlements — than the single-sensor (Landsat 8) approach used here. This suggests that while the OBIA concept applied in this project aligns with current research, its performance remains constrained by the resolution and complexity of the input data.",
-    "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
-    ]
-  },
-  {
-    "objectID": "week7.html#applications",
-    "href": "week7.html#applications",
-    "title": "Dar es Salaam Land Cover Classification",
-    "section": "Applications",
-    "text": "Applications\nThese methods have clear applications in urban planning, land-use change monitoring, and informal settlement detection, where combining sub-pixel and object-based approaches can improve mapping accuracy in heterogeneous, rapidly changing urban areas. Natural extensions include incorporating higher-resolution data (e.g. Sentinel-2 or PlanetScope), adding texture and vegetation-index features, and applying more sophisticated classifiers such as Random Forest or deep learning — with potential integration into spatial planning and disaster-mitigation workflows.",
-    "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
-    ]
-  },
-  {
-    "objectID": "week7.html#references",
-    "href": "week7.html#references",
-    "title": "Dar es Salaam Land Cover Classification",
-    "section": "References",
-    "text": "References\nFoody, G.M., 2004. Sub-Pixel Methods in Remote Sensing, in: Jong, S.M.D., Meer, F.D.V. der (Eds.), Remote Sensing Image Analysis: Including The Spatial Domain, Remote Sensing and Digital Image Processing. Springer Netherlands, Dordrecht, pp. 37–49.\nMatarira, D., Mutanga, O., Naidu, M., Vizzari, M., 2023. Object-Based Informal Settlement Mapping in Google Earth Engine Using the Integration of Sentinel-1, Sentinel-2, and PlanetScope Satellite Data. Land 12, 99.",
-    "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
     ]
   },
   {
@@ -167,6 +57,116 @@
     "text": "Methods in brief\n\nData: Landsat 8/9 (Google Earth Engine) for land surface temperature and NDVI; NLCD for impervious surface; OpenStreetMap for building footprints and green space; CDC/ATSDR Social Vulnerability Index for income classification\nSample: 697 census tracts, split at the median into Low-Income (n=349) and High-Income (n=348) groups\nAnalysis: descriptive and spatial analysis → Welch’s t-test → income-stratified OLS regression → Blinder-Oaxaca twofold decomposition (Reimers weighting)\n\nFull R/Google Earth Engine analysis code available on request.",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County</span>"
+    ]
+  },
+  {
+    "objectID": "week8-9.html",
+    "href": "week8-9.html",
+    "title": "Jakarta Land Surface Temperature & Heat Index Analysis",
+    "section": "",
+    "text": "Overview\nThis project uses satellite thermal data to analyse land surface temperature (LST) and urban heat distribution in Central Jakarta, in two stages: a single-date heat index map from Landsat 8, and a multi-year (2023) time series built from MODIS Terra and Aqua data.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jakarta Land Surface Temperature & Heat Index Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "week8-9.html#part-1-landsat-8-heat-index",
+    "href": "week8-9.html#part-1-landsat-8-heat-index",
+    "title": "Jakarta Land Surface Temperature & Heat Index Analysis",
+    "section": "Part 1: Landsat 8 Heat Index",
+    "text": "Part 1: Landsat 8 Heat Index\n\nMethod\nLandsat 8 imagery was converted from Kelvin to Celsius, averaged to derive mean surface temperature, and analysed spatially on a grid. The main outputs are an average temperature map and a percentile-based heat index map classifying temperatures into five categories: a relative rather than absolute measure of heat, useful for identifying hotspots within the local context of Central Jakarta.\n\n\nResults\n\n\n\nHeat index, Central Jakarta\n\n\nThe heat index map shows clear spatial variation in surface temperature across Central Jakarta. The highest values (dark red) are concentrated in the eastern and northern parts of the study area, while lower values cluster in the central and western parts. This pattern is consistent with high building density, intense urban activity, and a dominance of impermeable surfaces (asphalt, concrete) that absorb and retain heat; areas with comparatively lower temperatures likely benefit from vegetation, open space, or better air circulation. Since the analysis does not directly incorporate land-cover data such as NDVI, this interpretation remains indicative rather than causal, but the overall pattern is consistent with the urban heat island effect, in which temperature varies with land use and development intensity.\n\n\nLimitations\nThe number of usable Landsat scenes was limited by cloud-cover filtering, so the temperature representation may not be fully stable across time. Landsat’s 30 m resolution may also be too coarse to capture microscale variation in highly heterogeneous urban environments. The analysis does not directly model causal factors such as vegetation, building density, or human activity; without additional data (e.g. NDVI, land use), the interpretation remains inferential, and ideally would be combined with other datasets for a fuller picture.\n\n\nSupporting Literature\nWilson (2020) shows that urban heat distribution is shaped not only by physical factors but by social history: areas affected by historical redlining tend to run hotter due to decades of under-investment in green space and infrastructure. This reframes temperature mapping as a question of social equity as much as environment: Central Jakarta’s high-heat-index areas likely also share characteristics of density and vegetation scarcity, even in a different social and historical context. Klinenberg (1999), studying the 1995 Chicago heat wave, argues that the impact of extreme heat is mediated by social factors such as isolation and economic condition, heat as a “social disaster,” not only a natural one. Together, these studies suggest that remote-sensing-based heat mapping is most useful when it feeds into a broader analysis that connects physical exposure to social and policy outcomes, rather than stopping at the map itself.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jakarta Land Surface Temperature & Heat Index Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "week8-9.html#part-2-modis-time-series-2023",
+    "href": "week8-9.html#part-2-modis-time-series-2023",
+    "title": "Jakarta Land Surface Temperature & Heat Index Analysis",
+    "section": "Part 2: MODIS Time Series (2023)",
+    "text": "Part 2: MODIS Time Series (2023)\n\nMethod\nBuilding on the single-date analysis, this stage uses MODIS Terra and Aqua imagery to construct a full-year (2023) LST time series for Central Jakarta, applying mean and standard deviation statistics to characterise temporal dynamics rather than relying on a single snapshot.\n\n\nResults\n\n\n\nTime series chart\n\n\n\n\n\nLST variability\n\n\n\n\n\nMean LST, 2023\n\n\nCentral Jakarta shows consistently higher temperatures than its surrounding areas across 2023, with distinct spatial variation in both mean temperature and variability. MODIS’s coarser resolution (1 km) is effective for capturing general, city-scale temperature patterns but is less able to resolve fine-grained differences (for example, between small green spaces and adjacent dense built-up areas) than Landsat-based analysis. Mean and standard deviation provide a useful first look at temporal dynamics, but do not test the statistical significance of observed changes in the way a more rigorous method, such as a t-test-based SAR change-detection approach, would.\n\n\nLimitations\nMODIS’s 1 km spatial resolution limits detection of small-scale intra-urban detail, in contrast to Landsat’s higher spatial but lower temporal resolution. The statistical approach used here (mean, standard deviation) does not explicitly test the significance of detected changes, so differences observed are not necessarily statistically significant. Atmospheric conditions, humidity, and cloud cover can also affect sensor-measured temperature values, so results should be interpreted with that in mind.\n\n\nSupporting Literature\nCanty (2020) describes SAR-based change detection using multi-temporal statistical analysis of backscatter values, which can identify significant change more robustly than simple descriptive statistics. Zhuang et al. (2019) similarly show that log-ratio and ratio methods in SAR change detection are sensitive to threshold choice and typically require independent validation (e.g. ROC curves). The approach used in this project, mean and standard deviation of LST, is a simpler, more accessible version of the same underlying principle: using multi-temporal data to characterise change. It could be extended toward the more rigorous statistical testing used in SAR-based change detection.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jakarta Land Surface Temperature & Heat Index Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "week8-9.html#applications",
+    "href": "week8-9.html#applications",
+    "title": "Jakarta Land Surface Temperature & Heat Index Analysis",
+    "section": "Applications",
+    "text": "Applications\nCombining single-date heat index mapping with multi-year temperature time series supports urban planning use cases such as identifying priority areas for green space investment or heat-mitigation measures, and can feed into local climate policy evaluation. Natural next steps include integrating higher-resolution data (e.g. combining Landsat and MODIS for a better spatial/temporal trade-off), incorporating NDVI or land-use data to move from inferential to more causal interpretation, and applying more rigorous statistical or machine-learning methods to change detection.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jakarta Land Surface Temperature & Heat Index Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "week8-9.html#references",
+    "href": "week8-9.html#references",
+    "title": "Jakarta Land Surface Temperature & Heat Index Analysis",
+    "section": "References",
+    "text": "References\nCanty, M.J. (2020) Image analysis, classification and change detection in remote sensing: with algorithms for ENVI/IDL and Python. 3rd edn. Boca Raton: CRC Press.\nKlinenberg, E., 1999. Denaturalizing Disaster: A Social Autopsy of the 1995 Chicago Heat Wave. Theory and Society 28, 239–295.\nWilson, B., 2020. Urban Heat Management and the Legacy of Redlining. Journal of the American Planning Association 86, 443–457.\nZhuang, H., Deng, K., Fan, H. and Yu, Y. (2019) ‘A comprehensive evaluation of change detection methods for SAR images’, Remote Sensing, 11(3), pp. 1–20.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Jakarta Land Surface Temperature & Heat Index Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "week7.html",
+    "href": "week7.html",
+    "title": "Dar es Salaam Land Cover Classification",
+    "section": "",
+    "text": "Overview\nThis project applies two complementary approaches to land cover classification in Google Earth Engine (GEE): sub-pixel spectral unmixing and object-based image analysis (OBIA). Landsat 8 (Level 2) surface reflectance imagery was processed with reflectance scaling, cloud-cover filtering, and median compositing, then clipped to a study area in Dar es Salaam, Tanzania.\nSpectral unmixing was used to estimate the proportion of urban, vegetation, and water cover within each pixel, followed by hard classification by selecting each pixel’s dominant fraction. For the OBIA approach, the same imagery was segmented with the SNIC algorithm, grouping pixels into objects by spectral and spatial similarity, then classified using CART (Classification and Regression Tree) with polygon training data. Both approaches resolve the scene into three classes: urban (red), vegetation (green), and water (blue), consistent with the general spatial layout of the study area.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
+    ]
+  },
+  {
+    "objectID": "week7.html#results",
+    "href": "week7.html#results",
+    "title": "Dar es Salaam Land Cover Classification",
+    "section": "Results",
+    "text": "Results\n\n\n\nFractions: water, urban, vegetation\n\n\n\n\n\nHard classification\n\n\nThe pixel-based and object-based approaches produce visibly different outputs. Spectral unmixing yields a smooth, continuous fraction surface that reflects the heterogeneous land cover typical of a city like Dar es Salaam. Reducing this to hard classification simplifies that continuous information into discrete classes, producing a more fragmented, “salt-and-pepper” pattern.\n\n\n\nSegmented image\n\n\n\n\n\nOBIA classification\n\n\nSNIC segmentation groups pixels into more spatially coherent objects, though the segments remain somewhat grid-like rather than following natural landscape boundaries. In the resulting OBIA classification, urban land cover is concentrated in the city centre, vegetation dominates the suburbs, and water is distributed along the coast and in inland water bodies. Some misclassification persists (vegetated areas occasionally classified as urban and vice versa), reflecting limits in spectral separability and training-data quality.\nThe OBIA approach reduces noise relative to pixel-based classification, but its output quality depends heavily on segmentation parameters and the number and distribution of training samples. Overly coarse segmentation produces blocks that poorly represent actual object shapes, and a limited, narrow set of training polygons constrains the classifier’s ability to separate spectrally similar classes. Using only three classes (urban, vegetation, water) is also a simplification; adding classes such as bare soil or informal settlements would better capture the complexity of a rapidly urbanising city.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
+    ]
+  },
+  {
+    "objectID": "week7.html#limitations",
+    "href": "week7.html#limitations",
+    "title": "Dar es Salaam Land Cover Classification",
+    "section": "Limitations",
+    "text": "Limitations\n\nLandsat 8’s 30 m spatial resolution produces many mixed pixels in complex urban areas, limiting accuracy at both the sub-pixel and OBIA stages.\nManually selected, limited training data can introduce classification bias: non-representative or overly small polygons reduce the classifier’s ability to capture true spectral variation.\nErrors in training-area selection (e.g. impure/non-homogeneous polygons) can further degrade model accuracy.\nGEE’s computational limits (memory constraints) forced some workflow simplifications, such as restricting SNIC to a small number of bands, which can reduce classification performance.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
+    ]
+  },
+  {
+    "objectID": "week7.html#supporting-literature",
+    "href": "week7.html#supporting-literature",
+    "title": "Dar es Salaam Land Cover Classification",
+    "section": "Supporting Literature",
+    "text": "Supporting Literature\nFoody (2004) highlights the value of sub-pixel methods for addressing the mixed-pixel problem, using spectral unmixing to produce continuous fractions rather than discrete classes, the same approach applied here, decomposing each pixel into urban, vegetation, and water components. Converting these continuous fractions to hard classification discards some of that information, since within-pixel variation is no longer represented. Matarira et al. (2023) implement a more complex OBIA workflow by combining Sentinel-1, Sentinel-2, and PlanetScope data, achieving higher accuracy and finer spatial detail, particularly for mapping informal settlements, than the single-sensor (Landsat 8) approach used here. This suggests that while the OBIA concept applied in this project aligns with current research, its performance remains constrained by the resolution and complexity of the input data.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
+    ]
+  },
+  {
+    "objectID": "week7.html#applications",
+    "href": "week7.html#applications",
+    "title": "Dar es Salaam Land Cover Classification",
+    "section": "Applications",
+    "text": "Applications\nThese methods have clear applications in urban planning, land-use change monitoring, and informal settlement detection, where combining sub-pixel and object-based approaches can improve mapping accuracy in heterogeneous, rapidly changing urban areas. Natural extensions include incorporating higher-resolution data (e.g. Sentinel-2 or PlanetScope), adding texture and vegetation-index features, and applying more sophisticated classifiers such as Random Forest or deep learning, with potential integration into spatial planning and disaster-mitigation workflows.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
+    ]
+  },
+  {
+    "objectID": "week7.html#references",
+    "href": "week7.html#references",
+    "title": "Dar es Salaam Land Cover Classification",
+    "section": "References",
+    "text": "References\nFoody, G.M., 2004. Sub-Pixel Methods in Remote Sensing, in: Jong, S.M.D., Meer, F.D.V. der (Eds.), Remote Sensing Image Analysis: Including The Spatial Domain, Remote Sensing and Digital Image Processing. Springer Netherlands, Dordrecht, pp. 37–49.\nMatarira, D., Mutanga, O., Naidu, M., Vizzari, M., 2023. Object-Based Informal Settlement Mapping in Google Earth Engine Using the Integration of Sentinel-1, Sentinel-2, and PlanetScope Satellite Data. Land 12, 99.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
     ]
   }
 ]
