@@ -7,16 +7,27 @@ Landsat 8 and MODIS satellite thermal data used to map land surface temperature 
 ## Key Findings
 
 ::: {.key-finding}
-- The highest heat-index values are concentrated in the **eastern and northern parts** of Central Jakarta, consistent with high building density, intense urban activity, and a dominance of impermeable surfaces.
-- Across the full **2023 MODIS time series**, Central Jakarta runs consistently hotter than its surrounding areas, pointing to a persistent, structural urban heat signature rather than a one-off weather event.
-- The pattern lines up with established urban heat island literature linking heat exposure to land use and development intensity.
+- The highest heat-index values cluster in the dense, built-up **east and north** of Central Jakarta, consistent with high building density and impermeable surfaces; heat index thresholds (Landsat, 1 km grid) range from under **22.4°C** (coolest 40% of the city) to above **31.8°C** (hottest 1%), a spread of roughly 9.4°C.
+- Measured directly, the **5 km buffer surrounding Jakarta Pusat runs ~2.5°C hotter on average** (26.2°C) than Jakarta Pusat itself (23.7°C): the administrative "centre" is not the thermal hotspot, likely reflecting Jakarta Pusat's institutional green space (e.g. Monas, government complexes) relative to the denser ring around it.
+- Across the full 2023 MODIS record, Central Jakarta's annual mean land surface temperature is **38.99°C** (spatial range 37.55-40.38°C), consistent with persistent structural heat rather than a one-off event. (MODIS LST reads systematically higher than Landsat LST due to differing retrieval methods, so the two figures are not directly comparable to each other.)
 :::
 
 ## Results
 
 ![Heat index, Central Jakarta](img/HeatIndex_Jakarta.png){width="600px"}
 
-Highest values (dark red) cluster in the dense, built-up east and north; lower values in the more open central and western areas, consistent with the urban heat island effect.
+Highest values (dark red) cluster in the dense, built-up east and north; lower values in the more open central and western areas.
+
+![Heat index thresholds by percentile](img/jkt_heat_thresholds_chart.png){width="85%"}
+
+Thresholds climb fastest between the 90th and 99th percentile, from 29.1°C to 31.8°C, the clearest sign of a small number of genuinely hot outlier zones rather than a gradual citywide gradient.
+
+**Jakarta Pusat vs. surrounding area** (mean LST, Landsat)
+
+| Area | Mean LST |
+|---|---|
+| Jakarta Pusat | 23.7°C |
+| Surrounding 5 km buffer | 26.2°C |
 
 ::: {layout-ncol="2"}
 ![Time series chart](img/Time_series_chart.png){group="jkt"}
@@ -26,16 +37,16 @@ Highest values (dark red) cluster in the dense, built-up east and north; lower v
 
 ![Mean LST, 2023](img/MeanLST_2023.png){width="70%"}
 
-Across the full 2023 MODIS record, Central Jakarta stays consistently hotter than its surroundings, with the time series (left) and variability map (right) built from the same underlying data.
+Across the full 2023 MODIS record, the time series (left) and variability map (right) are built from the same underlying data; the area's annual mean sits at 38.99°C.
 
 ## Implications
 
-Landsat's 30 m resolution and MODIS's 1 km resolution each trade off spatial detail against temporal coverage, and neither directly models causal drivers such as vegetation or building density, so the pattern shown here is indicative rather than causal. Even so, combining a single-date heat index with a multi-year time series supports practical use cases: identifying priority areas for green space or heat-mitigation investment, and feeding into climate policy evaluation. For a tropical megacity like Jakarta, where heat and flooding pressures already intersect with dense informal settlement, this kind of spatially explicit evidence could help prioritise where greening or cool-roofing interventions matter most.
+Landsat's 30 m resolution and MODIS's 1 km resolution each trade off spatial detail against temporal coverage, and neither directly models causal drivers such as vegetation or building density, so the pattern shown here is indicative rather than causal. The Jakarta Pusat-vs-buffer result is also a reminder not to assume administrative boundaries map onto thermal ones: targeting heat-mitigation investment by "distance from city centre" alone would have missed the hotter ring just outside it. Even so, combining a single-date heat index with a multi-year time series supports practical use cases: identifying priority areas for green space or heat-mitigation investment, and feeding into climate policy evaluation. For a tropical megacity like Jakarta, where heat and flooding pressures already intersect with dense informal settlement, this kind of spatially explicit evidence could help prioritise where greening or cool-roofing interventions matter most.
 
 ## Methods in brief
 
 - **Data**: Landsat 8 (single-date heat index); MODIS Terra/Aqua (2023 time series)
-- **Method**: Kelvin→Celsius conversion and percentile-based 5-category heat index (Landsat); mean and standard deviation across the 2023 record (MODIS)
-- **Key caveat**: cloud-cover filtering limited usable Landsat scenes, and neither sensor's resolution captures fine intra-urban detail
+- **Method**: Kelvin→Celsius conversion and percentile-based 5-category heat index (Landsat); mean and standard deviation across the 2023 record (MODIS); direct comparison of Jakarta Pusat against a 5 km surrounding buffer
+- **Key caveat**: cloud-cover filtering limited usable Landsat scenes, and neither sensor's resolution captures fine intra-urban detail; Landsat and MODIS LST values are not directly comparable to each other
 
 *Full Google Earth Engine code available on request.*
