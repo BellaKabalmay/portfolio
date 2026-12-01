@@ -143,22 +143,10 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
-  <li><a href="#part-1-landsat-8-heat-index" id="toc-part-1-landsat-8-heat-index" class="nav-link" data-scroll-target="#part-1-landsat-8-heat-index">Part 1: Landsat 8 Heat Index</a>
-  <ul class="collapse">
-  <li><a href="#method" id="toc-method" class="nav-link" data-scroll-target="#method">Method</a></li>
+  <li><a href="#key-findings" id="toc-key-findings" class="nav-link" data-scroll-target="#key-findings">Key Findings</a></li>
   <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a></li>
-  <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations">Limitations</a></li>
-  <li><a href="#supporting-literature" id="toc-supporting-literature" class="nav-link" data-scroll-target="#supporting-literature">Supporting Literature</a></li>
-  </ul></li>
-  <li><a href="#part-2-modis-time-series-2023" id="toc-part-2-modis-time-series-2023" class="nav-link" data-scroll-target="#part-2-modis-time-series-2023">Part 2: MODIS Time Series (2023)</a>
-  <ul class="collapse">
-  <li><a href="#method-1" id="toc-method-1" class="nav-link" data-scroll-target="#method-1">Method</a></li>
-  <li><a href="#results-1" id="toc-results-1" class="nav-link" data-scroll-target="#results-1">Results</a></li>
-  <li><a href="#limitations-1" id="toc-limitations-1" class="nav-link" data-scroll-target="#limitations-1">Limitations</a></li>
-  <li><a href="#supporting-literature-1" id="toc-supporting-literature-1" class="nav-link" data-scroll-target="#supporting-literature-1">Supporting Literature</a></li>
-  </ul></li>
-  <li><a href="#applications" id="toc-applications" class="nav-link" data-scroll-target="#applications">Applications</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  <li><a href="#implications" id="toc-implications" class="nav-link" data-scroll-target="#implications">Implications</a></li>
+  <li><a href="#methods-in-brief" id="toc-methods-in-brief" class="nav-link" data-scroll-target="#methods-in-brief">Methods in brief</a></li>
   </ul>
 </nav>
     </div>
@@ -186,52 +174,49 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="overview" class="level2">
 <h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>This project uses satellite thermal data to analyse land surface temperature (LST) and urban heat distribution in Central Jakarta, in two stages: a single-date heat index map from Landsat 8, and a multi-year (2023) time series built from MODIS Terra and Aqua data.</p>
+<p>Landsat 8 and MODIS satellite thermal data used to map land surface temperature (LST) and urban heat in Central Jakarta: a single-date heat index (Landsat 8) and a 2023 multi-year time series (MODIS Terra/Aqua).</p>
 </section>
-<section id="part-1-landsat-8-heat-index" class="level2">
-<h2 class="anchored" data-anchor-id="part-1-landsat-8-heat-index">Part 1: Landsat 8 Heat Index</h2>
-<section id="method" class="level3">
-<h3 class="anchored" data-anchor-id="method">Method</h3>
-<p>Landsat 8 imagery was converted from Kelvin to Celsius, averaged to derive mean surface temperature, and analysed spatially on a grid. The main outputs are an average temperature map and a percentile-based heat index map classifying temperatures into five categories: a relative rather than absolute measure of heat, useful for identifying hotspots within the local context of Central Jakarta.</p>
+<section id="key-findings" class="level2">
+<h2 class="anchored" data-anchor-id="key-findings">Key Findings</h2>
+<div class="key-finding">
+<ul>
+<li>The highest heat-index values are concentrated in the <strong>eastern and northern parts</strong> of Central Jakarta, consistent with high building density, intense urban activity, and a dominance of impermeable surfaces.</li>
+<li>Across the full <strong>2023 MODIS time series</strong>, Central Jakarta runs consistently hotter than its surrounding areas, pointing to a persistent, structural urban heat signature rather than a one-off weather event.</li>
+<li>The pattern lines up with established urban heat island literature linking heat exposure to land use and development intensity.</li>
+</ul>
+</div>
 </section>
-<section id="results" class="level3">
-<h3 class="anchored" data-anchor-id="results">Results</h3>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="img/HeatIndex_Jakarta.png" class="img-fluid figure-img" width="600"></p>
 <figcaption>Heat index, Central Jakarta</figcaption>
 </figure>
 </div>
-<p>The heat index map shows clear spatial variation in surface temperature across Central Jakarta. The highest values (dark red) are concentrated in the eastern and northern parts of the study area, while lower values cluster in the central and western parts. This pattern is consistent with high building density, intense urban activity, and a dominance of impermeable surfaces (asphalt, concrete) that absorb and retain heat; areas with comparatively lower temperatures likely benefit from vegetation, open space, or better air circulation. Since the analysis does not directly incorporate land-cover data such as NDVI, this interpretation remains indicative rather than causal, but the overall pattern is consistent with the urban heat island effect, in which temperature varies with land use and development intensity.</p>
-</section>
-<section id="limitations" class="level3">
-<h3 class="anchored" data-anchor-id="limitations">Limitations</h3>
-<p>The number of usable Landsat scenes was limited by cloud-cover filtering, so the temperature representation may not be fully stable across time. Landsat’s 30 m resolution may also be too coarse to capture microscale variation in highly heterogeneous urban environments. The analysis does not directly model causal factors such as vegetation, building density, or human activity; without additional data (e.g.&nbsp;NDVI, land use), the interpretation remains inferential, and ideally would be combined with other datasets for a fuller picture.</p>
-</section>
-<section id="supporting-literature" class="level3">
-<h3 class="anchored" data-anchor-id="supporting-literature">Supporting Literature</h3>
-<p>Wilson (2020) shows that urban heat distribution is shaped not only by physical factors but by social history: areas affected by historical redlining tend to run hotter due to decades of under-investment in green space and infrastructure. This reframes temperature mapping as a question of social equity as much as environment: Central Jakarta’s high-heat-index areas likely also share characteristics of density and vegetation scarcity, even in a different social and historical context. Klinenberg (1999), studying the 1995 Chicago heat wave, argues that the impact of extreme heat is mediated by social factors such as isolation and economic condition, heat as a “social disaster,” not only a natural one. Together, these studies suggest that remote-sensing-based heat mapping is most useful when it feeds into a broader analysis that connects physical exposure to social and policy outcomes, rather than stopping at the map itself.</p>
-</section>
-</section>
-<section id="part-2-modis-time-series-2023" class="level2">
-<h2 class="anchored" data-anchor-id="part-2-modis-time-series-2023">Part 2: MODIS Time Series (2023)</h2>
-<section id="method-1" class="level3">
-<h3 class="anchored" data-anchor-id="method-1">Method</h3>
-<p>Building on the single-date analysis, this stage uses MODIS Terra and Aqua imagery to construct a full-year (2023) LST time series for Central Jakarta, applying mean and standard deviation statistics to characterise temporal dynamics rather than relying on a single snapshot.</p>
-</section>
-<section id="results-1" class="level3">
-<h3 class="anchored" data-anchor-id="results-1">Results</h3>
+<p>Highest values (dark red) cluster in the dense, built-up east and north; lower values in the more open central and western areas, consistent with the urban heat island effect.</p>
+<div>
+
+</div>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="img/Time_series_chart.png" class="img-fluid figure-img" style="width:70.0%"></p>
+<p><img src="img/Time_series_chart.png" class="img-fluid figure-img" data-group="jkt"></p>
 <figcaption>Time series chart</figcaption>
 </figure>
 </div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="img/LST_variability.png" class="img-fluid figure-img" style="width:70.0%"></p>
+<p><img src="img/LST_variability.png" class="img-fluid figure-img" data-group="jkt"></p>
 <figcaption>LST variability</figcaption>
 </figure>
+</div>
+</div>
+</div>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -239,27 +224,20 @@ ul.task-list li input[type="checkbox"] {
 <figcaption>Mean LST, 2023</figcaption>
 </figure>
 </div>
-<p>Central Jakarta shows consistently higher temperatures than its surrounding areas across 2023, with distinct spatial variation in both mean temperature and variability. MODIS’s coarser resolution (1 km) is effective for capturing general, city-scale temperature patterns but is less able to resolve fine-grained differences (for example, between small green spaces and adjacent dense built-up areas) than Landsat-based analysis. Mean and standard deviation provide a useful first look at temporal dynamics, but do not test the statistical significance of observed changes in the way a more rigorous method, such as a t-test-based SAR change-detection approach, would.</p>
+<p>Across the full 2023 MODIS record, Central Jakarta stays consistently hotter than its surroundings, with the time series (left) and variability map (right) built from the same underlying data.</p>
 </section>
-<section id="limitations-1" class="level3">
-<h3 class="anchored" data-anchor-id="limitations-1">Limitations</h3>
-<p>MODIS’s 1 km spatial resolution limits detection of small-scale intra-urban detail, in contrast to Landsat’s higher spatial but lower temporal resolution. The statistical approach used here (mean, standard deviation) does not explicitly test the significance of detected changes, so differences observed are not necessarily statistically significant. Atmospheric conditions, humidity, and cloud cover can also affect sensor-measured temperature values, so results should be interpreted with that in mind.</p>
+<section id="implications" class="level2">
+<h2 class="anchored" data-anchor-id="implications">Implications</h2>
+<p>Landsat’s 30 m resolution and MODIS’s 1 km resolution each trade off spatial detail against temporal coverage, and neither directly models causal drivers such as vegetation or building density, so the pattern shown here is indicative rather than causal. Even so, combining a single-date heat index with a multi-year time series supports practical use cases: identifying priority areas for green space or heat-mitigation investment, and feeding into climate policy evaluation. For a tropical megacity like Jakarta, where heat and flooding pressures already intersect with dense informal settlement, this kind of spatially explicit evidence could help prioritise where greening or cool-roofing interventions matter most.</p>
 </section>
-<section id="supporting-literature-1" class="level3">
-<h3 class="anchored" data-anchor-id="supporting-literature-1">Supporting Literature</h3>
-<p>Canty (2020) describes SAR-based change detection using multi-temporal statistical analysis of backscatter values, which can identify significant change more robustly than simple descriptive statistics. Zhuang et al.&nbsp;(2019) similarly show that log-ratio and ratio methods in SAR change detection are sensitive to threshold choice and typically require independent validation (e.g.&nbsp;ROC curves). The approach used in this project, mean and standard deviation of LST, is a simpler, more accessible version of the same underlying principle: using multi-temporal data to characterise change. It could be extended toward the more rigorous statistical testing used in SAR-based change detection.</p>
-</section>
-</section>
-<section id="applications" class="level2">
-<h2 class="anchored" data-anchor-id="applications">Applications</h2>
-<p>Combining single-date heat index mapping with multi-year temperature time series supports urban planning use cases such as identifying priority areas for green space investment or heat-mitigation measures, and can feed into local climate policy evaluation. Natural next steps include integrating higher-resolution data (e.g.&nbsp;combining Landsat and MODIS for a better spatial/temporal trade-off), incorporating NDVI or land-use data to move from inferential to more causal interpretation, and applying more rigorous statistical or machine-learning methods to change detection.</p>
-</section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References</h2>
-<p>Canty, M.J. (2020) <em>Image analysis, classification and change detection in remote sensing: with algorithms for ENVI/IDL and Python.</em> 3rd edn. Boca Raton: CRC Press.</p>
-<p>Klinenberg, E., 1999. Denaturalizing Disaster: A Social Autopsy of the 1995 Chicago Heat Wave. <em>Theory and Society</em> 28, 239–295.</p>
-<p>Wilson, B., 2020. Urban Heat Management and the Legacy of Redlining. <em>Journal of the American Planning Association</em> 86, 443–457.</p>
-<p>Zhuang, H., Deng, K., Fan, H. and Yu, Y. (2019) ‘A comprehensive evaluation of change detection methods for SAR images’, <em>Remote Sensing</em>, 11(3), pp.&nbsp;1–20.</p>
+<section id="methods-in-brief" class="level2">
+<h2 class="anchored" data-anchor-id="methods-in-brief">Methods in brief</h2>
+<ul>
+<li><strong>Data</strong>: Landsat 8 (single-date heat index); MODIS Terra/Aqua (2023 time series)</li>
+<li><strong>Method</strong>: Kelvin→Celsius conversion and percentile-based 5-category heat index (Landsat); mean and standard deviation across the 2023 record (MODIS)</li>
+<li><strong>Key caveat</strong>: cloud-cover filtering limited usable Landsat scenes, and neither sensor’s resolution captures fine intra-urban detail</li>
+</ul>
+<p><em>Full Google Earth Engine code available on request.</em></p>
 
 
 </section>
