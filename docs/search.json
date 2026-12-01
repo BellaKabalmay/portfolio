@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Bella Chyntia Kabalmay: GIS & Remote Sensing Portfolio",
     "section": "",
-    "text": "About\nExperienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatial workflows. This site collects three projects that reflect that range:",
+    "text": "About\nExperienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatial workflows. This site collects a range of projects that reflect that background:",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>About</span>"
     ]
@@ -24,7 +24,7 @@
     "href": "dissertation.html",
     "title": "MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County",
     "section": "",
-    "text": "Overview\nUrban heat islands and socioeconomic disparities in heat exposure are each well documented separately, but the physical mechanism connecting them is rarely quantified. This dissertation asks to what extent urban form, vegetation greenness, green space, impervious surface, and building density, explains the gap in heat exposure between high- and low-income neighbourhoods in Miami-Dade County, Florida.\nUsing 697 census tracts, Landsat-derived land surface temperature (LST), and income data from the CDC/ATSDR Social Vulnerability Index, the analysis proceeds through descriptive analysis, a significance test, income-stratified regression, and Blinder-Oaxaca decomposition, a statistical method borrowed from labour economics that splits a gap between two groups into how much is explained by differing levels of a characteristic, versus how much is explained by that characteristic having a different effect depending on the group.",
+    "text": "Overview\nTo What Extent Does Urban Form Explain the Relationship Between Heat Exposure and Socioeconomic Status? A Decomposition Analysis of Miami-Dade County, Florida\nMSc Urban Spatial Science, University College London (UCL CASA), 2025–2026\nUrban heat islands and socioeconomic disparities in heat exposure are each well documented separately, but the physical mechanism connecting them is rarely quantified. This dissertation asks to what extent urban form, vegetation greenness, green space, impervious surface, and building density, explains the gap in heat exposure between high- and low-income neighbourhoods in Miami-Dade County, Florida.\nUsing 697 census tracts, Landsat-derived land surface temperature (LST), and income data from the CDC/ATSDR Social Vulnerability Index, the analysis proceeds through descriptive analysis, a significance test, income-stratified regression, and Blinder-Oaxaca decomposition, a statistical method borrowed from labour economics that splits a gap between two groups into how much is explained by differing levels of a characteristic, versus how much is explained by that characteristic having a different effect depending on the group.",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County</span>"
     ]
@@ -167,6 +167,76 @@
     "text": "References\nFoody, G.M., 2004. Sub-Pixel Methods in Remote Sensing, in: Jong, S.M.D., Meer, F.D.V. der (Eds.), Remote Sensing Image Analysis: Including The Spatial Domain, Remote Sensing and Digital Image Processing. Springer Netherlands, Dordrecht, pp. 37–49.\nMatarira, D., Mutanga, O., Naidu, M., Vizzari, M., 2023. Object-Based Informal Settlement Mapping in Google Earth Engine Using the Integration of Sentinel-1, Sentinel-2, and PlanetScope Satellite Data. Land 12, 99.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
+    ]
+  },
+  {
+    "objectID": "tanimbar.html",
+    "href": "tanimbar.html",
+    "title": "Kepulauan Tanimbar Land Cover Analysis",
+    "section": "",
+    "text": "Overview\nThis project maps and analyses land cover distribution across Kepulauan Tanimbar, an island group in Maluku Province, Indonesia, using Google Earth Engine (GEE) and the ESA WorldCover 2021 dataset. Accurate, up-to-date land cover information supports regional planning, coastal ecosystem conservation (particularly mangroves), and environmental change monitoring in this island region. Completed as part of an expert-led geoscience training programme (Geoaccess Indonesia, August 2026).",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kepulauan Tanimbar Land Cover Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "tanimbar.html#method",
+    "href": "tanimbar.html#method",
+    "title": "Kepulauan Tanimbar Land Cover Analysis",
+    "section": "Method",
+    "text": "Method\nThe analysis follows a standard cloud-based land cover workflow in GEE:\n\nDefine the area of interest: the administrative boundary of Kabupaten Kepulauan Tanimbar.\nLoad the dataset: ESA WorldCover 2021 (10 m resolution) into Google Earth Engine.\nClip to the study area: the land cover raster is clipped to the AOI boundary.\nCompute class area: per-pixel area is summed for each of the 9 land cover classes using a reducer.\nCompute percentages: each class’s area is expressed as a percentage of total mapped area.\nPublish as a GEE App: an interactive map, legend, and chart interface is built and published for public access.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kepulauan Tanimbar Land Cover Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "tanimbar.html#data",
+    "href": "tanimbar.html#data",
+    "title": "Kepulauan Tanimbar Land Cover Analysis",
+    "section": "Data",
+    "text": "Data\nESA WorldCover 2021 (10 m spatial resolution) was used as the primary data source, classifying the study area into 9 land cover classes: tree cover, shrubland, grassland, cropland, built-up, bare/sparse vegetation, permanent water bodies, herbaceous wetland, and mangroves.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kepulauan Tanimbar Land Cover Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "tanimbar.html#results",
+    "href": "tanimbar.html#results",
+    "title": "Kepulauan Tanimbar Land Cover Analysis",
+    "section": "Results",
+    "text": "Results\n\n\n\nLand cover map, Kepulauan Tanimbar\n\n\nA total of 4,432.49 km² was mapped across the island group. Tree cover (dark green) dominates almost the entire main island, while mangroves (lighter green) are concentrated along the coastline.\n\n\n\nLand cover class distribution\n\n\nThe three largest classes are tree cover (84.8%), mangroves (8.4%), and grassland (5.7%). The remaining six classes (shrubland, cropland, built-up, bare/sparse vegetation, permanent water bodies, herbaceous wetland) together account for less than 1.1% of the total mapped area.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kepulauan Tanimbar Land Cover Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "tanimbar.html#analysis",
+    "href": "tanimbar.html#analysis",
+    "title": "Kepulauan Tanimbar Land Cover Analysis",
+    "section": "Analysis",
+    "text": "Analysis\nTree cover dominates Kepulauan Tanimbar at nearly 85% of the total area, indicating a largely intact natural forest cover with minimal disturbance. Mangroves rank second (8.4%), underscoring the importance of coastal ecosystems in this island group as both a shoreline buffer and marine habitat. Grassland (5.7%) is likely distributed across open areas or savanna on the smaller islands. The very small proportions of cropland, built-up, and bare/sparse vegetation classes point to limited urbanisation and agricultural activity across the study area.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kepulauan Tanimbar Land Cover Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "tanimbar.html#conclusion",
+    "href": "tanimbar.html#conclusion",
+    "title": "Kepulauan Tanimbar Land Cover Analysis",
+    "section": "Conclusion",
+    "text": "Conclusion\nTree cover is the dominant land cover class (84.8%) in Kepulauan Tanimbar, reflecting well-preserved natural vegetation. Mangroves (8.4%) play an important coastal-ecosystem role worth continued conservation attention, while built-up and agricultural land remain minimal, indicating low development pressure. The project demonstrates that a Google Earth Engine-based workflow is an effective, efficient approach to land cover mapping at island-group scale using high-resolution open data.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kepulauan Tanimbar Land Cover Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "tanimbar.html#links-resources",
+    "href": "tanimbar.html#links-resources",
+    "title": "Kepulauan Tanimbar Land Cover Analysis",
+    "section": "Links & Resources",
+    "text": "Links & Resources\n\nInteractive GEE App (map, legend, chart)\nGoogle Earth Engine code editor (full script)",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Kepulauan Tanimbar Land Cover Analysis</span>"
     ]
   }
 ]
