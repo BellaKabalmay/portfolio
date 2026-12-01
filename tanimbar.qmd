@@ -2,40 +2,33 @@
 
 ## Overview
 
-This project maps and analyses land cover distribution across Kepulauan Tanimbar, an island group in Maluku Province, Indonesia, using Google Earth Engine (GEE) and the ESA WorldCover 2021 dataset. Accurate, up-to-date land cover information supports regional planning, coastal ecosystem conservation (particularly mangroves), and environmental change monitoring in this island region. Completed as part of an expert-led geoscience training programme (Geoaccess Indonesia, August 2026).
+Land cover mapping across Kepulauan Tanimbar (Maluku, Indonesia) using Google Earth Engine and ESA WorldCover 2021, supporting regional planning and coastal (mangrove) conservation. Completed as part of an expert-led geoscience training programme (Geoaccess Indonesia, August 2026).
 
-## Method
+## Key Finding
 
-The analysis follows a standard cloud-based land cover workflow in GEE:
-
-1. **Define the area of interest**: the administrative boundary of Kabupaten Kepulauan Tanimbar.
-2. **Load the dataset**: ESA WorldCover 2021 (10 m resolution) into Google Earth Engine.
-3. **Clip to the study area**: the land cover raster is clipped to the AOI boundary.
-4. **Compute class area**: per-pixel area is summed for each of the 9 land cover classes using a reducer.
-5. **Compute percentages**: each class's area is expressed as a percentage of total mapped area.
-6. **Publish as a GEE App**: an interactive map, legend, and chart interface is built and published for public access.
-
-## Data
-
-ESA WorldCover 2021 (10 m spatial resolution) was used as the primary data source, classifying the study area into 9 land cover classes: tree cover, shrubland, grassland, cropland, built-up, bare/sparse vegetation, permanent water bodies, herbaceous wetland, and mangroves.
+::: {.key-finding}
+Of the **4,432.49 km²** mapped, **tree cover accounts for 84.8%**, with mangroves (8.4%) and grassland (5.7%) a distant second and third. The remaining six classes combined, including built-up and cropland, account for **less than 1.1%** of the total area, an island group with a largely intact natural landscape and very limited development pressure.
+:::
 
 ## Results
 
-![Land cover map, Kepulauan Tanimbar](img/tanimbar_landcover_map.png){width="80%"}
+![Land cover map, Kepulauan Tanimbar](img/tanimbar_landcover_map.png){width="85%"}
 
-A total of **4,432.49 km²** was mapped across the island group. Tree cover (dark green) dominates almost the entire main island, while mangroves (lighter green) are concentrated along the coastline.
+Tree cover (dark green) dominates almost the entire main island; mangroves (lighter green) concentrate along the coastline.
 
-![Land cover class distribution](img/tanimbar_landcover_chart.png){width="70%"}
+![Land cover class distribution](img/tanimbar_landcover_chart.png){width="60%"}
 
-The three largest classes are tree cover (84.8%), mangroves (8.4%), and grassland (5.7%). The remaining six classes (shrubland, cropland, built-up, bare/sparse vegetation, permanent water bodies, herbaceous wetland) together account for less than 1.1% of the total mapped area.
+Tree cover, mangroves, and grassland together account for nearly 99% of the mapped area.
 
-## Analysis
+## Implications
 
-Tree cover dominates Kepulauan Tanimbar at nearly 85% of the total area, indicating a largely intact natural forest cover with minimal disturbance. Mangroves rank second (8.4%), underscoring the importance of coastal ecosystems in this island group as both a shoreline buffer and marine habitat. Grassland (5.7%) is likely distributed across open areas or savanna on the smaller islands. The very small proportions of cropland, built-up, and bare/sparse vegetation classes point to limited urbanisation and agricultural activity across the study area.
+As a global product, ESA WorldCover was not locally ground-truthed for Tanimbar specifically, so boundary precision between similar classes (e.g. mangrove vs. swamp forest) should be read with some caution, and the single-year (2021) snapshot does not capture change over time. Even so, island-group statistics like these have direct use in regional spatial planning and coastal conservation prioritisation, especially for tracking mangrove extent as a nature-based coastal defence. Publishing the result as a public, interactive GEE App also makes it usable by local government or conservation stakeholders without GIS software of their own.
 
-## Conclusion
+## Methods in brief
 
-Tree cover is the dominant land cover class (84.8%) in Kepulauan Tanimbar, reflecting well-preserved natural vegetation. Mangroves (8.4%) play an important coastal-ecosystem role worth continued conservation attention, while built-up and agricultural land remain minimal, indicating low development pressure. The project demonstrates that a Google Earth Engine-based workflow is an effective, efficient approach to land cover mapping at island-group scale using high-resolution open data.
+- **Data**: ESA WorldCover 2021 (10 m resolution), 9 land cover classes
+- **Method**: AOI defined from the Kepulauan Tanimbar administrative boundary → clip raster → per-class area and percentage via GEE reducers → published as a public GEE App
+- **Key caveat**: global product, not locally validated; single-year snapshot
 
 ## Links & Resources
 
