@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 book:
-  title: "Bella Chyntia Kabalmay — GIS & Remote Sensing Portfolio"
+  title: "Bella Chyntia Kabalmay: GIS & Remote Sensing Portfolio"
   author: "Bella Chyntia Kabalmay"
   chapters:
     - index.qmd

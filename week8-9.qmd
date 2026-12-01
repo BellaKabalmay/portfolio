@@ -8,13 +8,13 @@ This project uses satellite thermal data to analyse land surface temperature (LS
 
 ### Method
 
-Landsat 8 imagery was converted from Kelvin to Celsius, averaged to derive mean surface temperature, and analysed spatially on a grid. The main outputs are an average temperature map and a percentile-based heat index map classifying temperatures into five categories — a relative rather than absolute measure of heat, useful for identifying hotspots within the local context of Central Jakarta.
+Landsat 8 imagery was converted from Kelvin to Celsius, averaged to derive mean surface temperature, and analysed spatially on a grid. The main outputs are an average temperature map and a percentile-based heat index map classifying temperatures into five categories: a relative rather than absolute measure of heat, useful for identifying hotspots within the local context of Central Jakarta.
 
 ### Results
 
 ![Heat index, Central Jakarta](img/HeatIndex_Jakarta.png){width="600px"}
 
-The heat index map shows clear spatial variation in surface temperature across Central Jakarta. The highest values (dark red) are concentrated in the eastern and northern parts of the study area, while lower values cluster in the central and western parts. This pattern is consistent with high building density, intense urban activity, and a dominance of impermeable surfaces (asphalt, concrete) that absorb and retain heat; areas with comparatively lower temperatures likely benefit from vegetation, open space, or better air circulation. Since the analysis does not directly incorporate land-cover data such as NDVI, this interpretation remains indicative rather than causal — but the overall pattern is consistent with the urban heat island effect, in which temperature varies with land use and development intensity.
+The heat index map shows clear spatial variation in surface temperature across Central Jakarta. The highest values (dark red) are concentrated in the eastern and northern parts of the study area, while lower values cluster in the central and western parts. This pattern is consistent with high building density, intense urban activity, and a dominance of impermeable surfaces (asphalt, concrete) that absorb and retain heat; areas with comparatively lower temperatures likely benefit from vegetation, open space, or better air circulation. Since the analysis does not directly incorporate land-cover data such as NDVI, this interpretation remains indicative rather than causal, but the overall pattern is consistent with the urban heat island effect, in which temperature varies with land use and development intensity.
 
 ### Limitations
 
@@ -22,7 +22,7 @@ The number of usable Landsat scenes was limited by cloud-cover filtering, so the
 
 ### Supporting Literature
 
-Wilson (2020) shows that urban heat distribution is shaped not only by physical factors but by social history — areas affected by historical redlining tend to run hotter due to decades of under-investment in green space and infrastructure. This reframes temperature mapping as a question of social equity as much as environment: Central Jakarta's high-heat-index areas likely also share characteristics of density and vegetation scarcity, even in a different social and historical context. Klinenberg (1999), studying the 1995 Chicago heat wave, argues that the impact of extreme heat is mediated by social factors such as isolation and economic condition — heat as a "social disaster," not only a natural one. Together, these studies suggest that remote-sensing-based heat mapping is most useful when it feeds into a broader analysis that connects physical exposure to social and policy outcomes, rather than stopping at the map itself.
+Wilson (2020) shows that urban heat distribution is shaped not only by physical factors but by social history: areas affected by historical redlining tend to run hotter due to decades of under-investment in green space and infrastructure. This reframes temperature mapping as a question of social equity as much as environment: Central Jakarta's high-heat-index areas likely also share characteristics of density and vegetation scarcity, even in a different social and historical context. Klinenberg (1999), studying the 1995 Chicago heat wave, argues that the impact of extreme heat is mediated by social factors such as isolation and economic condition, heat as a "social disaster," not only a natural one. Together, these studies suggest that remote-sensing-based heat mapping is most useful when it feeds into a broader analysis that connects physical exposure to social and policy outcomes, rather than stopping at the map itself.
 
 ## Part 2: MODIS Time Series (2023)
 
@@ -38,7 +38,7 @@ Building on the single-date analysis, this stage uses MODIS Terra and Aqua image
 
 ![Mean LST, 2023](img/MeanLST_2023.png){width="70%"}
 
-Central Jakarta shows consistently higher temperatures than its surrounding areas across 2023, with distinct spatial variation in both mean temperature and variability. MODIS's coarser resolution (1 km) is effective for capturing general, city-scale temperature patterns but is less able to resolve fine-grained differences — for example, between small green spaces and adjacent dense built-up areas — than Landsat-based analysis. Mean and standard deviation provide a useful first look at temporal dynamics, but do not test the statistical significance of observed changes in the way a more rigorous method, such as a t-test-based SAR change-detection approach, would.
+Central Jakarta shows consistently higher temperatures than its surrounding areas across 2023, with distinct spatial variation in both mean temperature and variability. MODIS's coarser resolution (1 km) is effective for capturing general, city-scale temperature patterns but is less able to resolve fine-grained differences (for example, between small green spaces and adjacent dense built-up areas) than Landsat-based analysis. Mean and standard deviation provide a useful first look at temporal dynamics, but do not test the statistical significance of observed changes in the way a more rigorous method, such as a t-test-based SAR change-detection approach, would.
 
 ### Limitations
 
@@ -46,7 +46,7 @@ MODIS's 1 km spatial resolution limits detection of small-scale intra-urban deta
 
 ### Supporting Literature
 
-Canty (2020) describes SAR-based change detection using multi-temporal statistical analysis of backscatter values, which can identify significant change more robustly than simple descriptive statistics. Zhuang et al. (2019) similarly show that log-ratio and ratio methods in SAR change detection are sensitive to threshold choice and typically require independent validation (e.g. ROC curves). The approach used in this project — mean and standard deviation of LST — is a simpler, more accessible version of the same underlying principle: using multi-temporal data to characterise change. It could be extended toward the more rigorous statistical testing used in SAR-based change detection.
+Canty (2020) describes SAR-based change detection using multi-temporal statistical analysis of backscatter values, which can identify significant change more robustly than simple descriptive statistics. Zhuang et al. (2019) similarly show that log-ratio and ratio methods in SAR change detection are sensitive to threshold choice and typically require independent validation (e.g. ROC curves). The approach used in this project, mean and standard deviation of LST, is a simpler, more accessible version of the same underlying principle: using multi-temporal data to characterise change. It could be extended toward the more rigorous statistical testing used in SAR-based change detection.
 
 ## Applications
 

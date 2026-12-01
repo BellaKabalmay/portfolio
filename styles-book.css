@@ -1,96 +1,108 @@
 /* =========================
-   QUARTO BOOK – REMOTE SENSING LEARNING DIARY
+   PORTFOLIO THEME
    ========================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap");
+
+:root {
+  --ink: #16232f;
+  --ink-soft: #4c5a67;
+  --navy: #10263f;
+  --teal: #0f8a82;
+  --teal-dark: #0b6a63;
+  --sand: #e8a94a;
+  --bg: #fbfaf7;
+  --card-bg: #ffffff;
+  --border: #e3e1da;
+}
 
 /* --- Main page --- */
 body {
-  font-family: "Calibri", "Arial", sans-serif;
+  font-family: "Inter", "Calibri", sans-serif;
   font-size: 17px;
-  line-height: 1.8;
-  color: #222222;
-  background-color: #ffffff;
+  line-height: 1.75;
+  color: var(--ink);
+  background-color: var(--bg);
 }
 
-/* Main content area */
 .quarto-container .content,
 main.content,
 .page-columns .content {
-  max-width: 850px;
+  max-width: 880px;
 }
 
-/* --- Title of the page/chapter --- */
+/* --- Headings --- */
+h1, h2, h3, h4 {
+  font-family: "Space Grotesk", "Calibri", sans-serif;
+  scroll-margin-top: 90px;
+}
+
 h1 {
-  font-family: "Calibri", "Arial", sans-serif;
-  font-size: 2rem;
+  font-size: 2.15rem;
   font-weight: 700;
-  color: #1f3c5b;
+  color: var(--navy);
   margin-top: 1.2em;
   margin-bottom: 0.7em;
-  border-bottom: 2px solid #d7dee7;
-  padding-bottom: 0.25em;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 0.3em;
+  letter-spacing: -0.01em;
 }
 
-/* --- Subtitle --- */
 h2 {
-  font-family: "Calibri", "Arial", sans-serif;
-  font-size: 1.45rem;
-  font-weight: 700;
-  color: #2e5b87;
-  margin-top: 1.4em;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--teal-dark);
+  margin-top: 1.5em;
   margin-bottom: 0.6em;
 }
 
 h3 {
-  font-family: "Calibri", "Arial", sans-serif;
   font-size: 1.2rem;
-  font-weight: 700;
-  color: #3d6f99;
+  font-weight: 600;
+  color: var(--navy);
   margin-top: 1.2em;
   margin-bottom: 0.5em;
 }
 
 h4 {
   font-size: 1.05rem;
-  font-weight: 700;
-  color: #4a4a4a;
+  font-weight: 600;
+  color: var(--ink-soft);
   margin-top: 1em;
   margin-bottom: 0.4em;
 }
 
-/* --- Paragraph --- */
+/* --- Paragraph / lists --- */
 p {
   font-size: 1rem;
   line-height: 1.8;
-  text-align: justify;
+  text-align: left;
   margin-bottom: 1em;
 }
 
-/* --- List / numbering --- */
-ul,
-ol {
+ul, ol {
   font-size: 1rem;
   line-height: 1.75;
   margin-bottom: 1em;
-  padding-left: 1.5em;
+  padding-left: 1.4em;
 }
 
 li {
-  margin-bottom: 0.35em;
+  margin-bottom: 0.4em;
 }
 
-/* --- Bold & italic texts --- */
 strong {
-  color: #1f3c5b;
-  font-weight: 700;
+  color: var(--navy);
+  font-weight: 600;
 }
 
 em {
   font-style: italic;
 }
 
-/* --- Link --- */
+/* --- Links --- */
 a {
-  color: #2a6db0;
+  color: var(--teal-dark);
   text-decoration: none;
 }
 
@@ -100,24 +112,24 @@ a:hover {
 
 /* --- Blockquote --- */
 blockquote {
-  border-left: 4px solid #2e5b87;
-  padding: 0.4em 1em;
+  border-left: 4px solid var(--teal);
+  padding: 0.4em 1.1em;
   margin: 1.2em 0;
-  color: #555555;
-  background-color: #f7fafc;
+  color: var(--ink-soft);
+  background-color: #f2f7f6;
   font-style: italic;
+  border-radius: 0 6px 6px 0;
 }
 
-/* --- Code inline --- */
+/* --- Code --- */
 code {
   font-family: "Consolas", "Courier New", monospace;
-  font-size: 0.92em;
-  background-color: #f4f6f8;
+  font-size: 0.9em;
+  background-color: #f1f0eb;
   padding: 0.15em 0.35em;
   border-radius: 4px;
 }
 
-/* --- Code block --- */
 pre code {
   display: block;
   padding: 1em;
@@ -125,33 +137,31 @@ pre code {
   line-height: 1.5;
 }
 
-/* --- Picture --- */
+/* --- Images / figures --- */
 img {
   max-width: 88%;
   height: auto;
   display: block;
   margin: 1.2rem auto;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
-/* --- Figure container --- */
 figure {
-  margin: 1.5rem auto;
+  margin: 1.6rem auto;
   text-align: center;
 }
 
-/* --- Caption picture: smaller --- */
 figcaption,
 .quarto-figure figcaption,
 figure .figure-caption {
   font-size: 0.82rem;
   line-height: 1.4;
-  color: #666666;
+  color: var(--ink-soft);
   text-align: center;
-  margin-top: 0.45rem;
+  margin-top: 0.5rem;
 }
 
-/* --- Table --- */
+/* --- Tables --- */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -159,33 +169,182 @@ table {
   font-size: 0.96rem;
 }
 
-th,
-td {
-  border: 1px solid #d9dfe6;
+th, td {
+  border: 1px solid var(--border);
   padding: 0.65em 0.8em;
   text-align: left;
 }
 
 th {
   background-color: #eef3f8;
-  font-weight: 700;
+  font-weight: 600;
+  color: var(--navy);
 }
 
-/* --- Sidebar TOC --- */
+/* --- Sidebar / TOC --- */
 .sidebar nav[role="doc-toc"] {
   font-size: 0.95rem;
 }
 
 .sidebar nav[role="doc-toc"] a {
-  color: #355c7d;
+  color: var(--ink-soft);
 }
 
-/* --- Section gap --- */
+.sidebar-navigation .active,
+.sidebar nav[role="doc-toc"] a.active {
+  color: var(--teal-dark) !important;
+  font-weight: 600;
+}
+
+.sidebar-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  color: var(--navy);
+}
+
 section {
   margin-bottom: 1.2rem;
 }
 
-/* --- heading not to close --- */
-h1, h2, h3, h4 {
-  scroll-margin-top: 90px;
+/* =========================
+   HERO (About / index page)
+   ========================= */
+
+.hero-banner {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--teal-dark) 100%);
+  border-radius: 16px;
+  padding: 2.6rem 2.4rem;
+  margin: 0.5rem 0 2.2rem 0;
+  color: #f6f8f7;
+}
+
+.hero-banner .hero-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--sand);
+  margin-bottom: 0.6rem;
+}
+
+.hero-banner h1 {
+  color: #ffffff;
+  border-bottom: none;
+  margin: 0 0 0.5rem 0;
+  padding-bottom: 0;
+  font-size: 2.3rem;
+}
+
+.hero-banner p.hero-tagline {
+  font-size: 1.08rem;
+  color: #dce6e3;
+  max-width: 640px;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.hero-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  padding: 0.5rem 1.05rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.hero-links a:hover {
+  background-color: rgba(255, 255, 255, 0.24);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   PROJECT CARDS
+   ========================= */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.1rem;
+  margin: 1.4rem 0 2rem 0;
+}
+
+.project-card {
+  display: block;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none !important;
+  color: var(--ink);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  box-shadow: 0 1px 2px rgba(16, 38, 63, 0.04);
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(16, 38, 63, 0.14);
+  border-color: var(--teal);
+}
+
+.project-card .project-thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  margin: 0;
+  border-radius: 0;
+}
+
+.project-card .project-body {
+  padding: 1rem 1.1rem 1.2rem 1.1rem;
+}
+
+.project-card .project-kicker {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--teal-dark);
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.project-card .project-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 0.35rem;
+  line-height: 1.3;
+}
+
+.project-card .project-desc {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-banner {
+    padding: 1.8rem 1.4rem;
+  }
+  .hero-banner h1 {
+    font-size: 1.7rem;
+  }
 }

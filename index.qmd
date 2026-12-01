@@ -1,15 +1,50 @@
 # About
 
-Geological engineer turned GIS and remote sensing analyst, working at the intersection of spatial data, urban systems, and socioeconomic analysis. Experienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatial workflows, with a background spanning geohazard mapping in Indonesia and urban climate analysis abroad.
+```{=html}
+<div class="hero-banner">
+  <div class="hero-eyebrow">GIS &amp; Remote Sensing Portfolio</div>
+  <h1>Bella Chyntia Kabalmay</h1>
+  <p class="hero-tagline">Geological engineer turned GIS and remote sensing analyst, working at the intersection of spatial data, urban systems, and socioeconomic analysis, with a background spanning geohazard mapping, urban heat analysis, and land-cover classification using satellite and geospatial data.</p>
+  <div class="hero-links">
+    <a href="mailto:kabalmaybella@gmail.com">✉️ Email</a>
+    <a href="https://www.linkedin.com/in/bella-kabalmay-577565152/">🔗 LinkedIn</a>
+    <a href="https://github.com/BellaKabalmay">💻 GitHub</a>
+  </div>
+</div>
+```
 
-This site collects three projects that reflect that range:
+Experienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatial workflows. This site collects three projects that reflect that range:
 
-- **[MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County](dissertation.qmd)** — a decomposition analysis of how urban form explains the relationship between heat exposure and socioeconomic status.
-- **[Jakarta Land Surface Temperature & Heat Index Analysis](week8-9.qmd)** — single-date and multi-year (MODIS, 2023) temperature mapping of Central Jakarta, linked to urban heat island and heat-justice literature.
-- **[Dar es Salaam Land Cover Classification](week7.qmd)** — sub-pixel spectral unmixing and object-based image classification (SNIC segmentation, CART) in Google Earth Engine.
+```{=html}
+<div class="project-grid">
+  <a class="project-card" href="dissertation.html">
+    <img class="project-thumb" src="img/dissertation_map_lst.png" alt="Miami-Dade land surface temperature map">
+    <div class="project-body">
+      <div class="project-kicker">MSc Dissertation</div>
+      <div class="project-title">Urban Heat &amp; Socioeconomic Inequality in Miami-Dade County</div>
+      <p class="project-desc">A decomposition analysis of how urban form explains the relationship between heat exposure and socioeconomic status.</p>
+    </div>
+  </a>
+  <a class="project-card" href="week8-9.html">
+    <img class="project-thumb" src="img/HeatIndex_Jakarta.png" alt="Central Jakarta heat index map">
+    <div class="project-body">
+      <div class="project-kicker">Remote Sensing</div>
+      <div class="project-title">Jakarta Land Surface Temperature &amp; Heat Index Analysis</div>
+      <p class="project-desc">Single-date and multi-year (MODIS, 2023) temperature mapping of Central Jakarta, linked to urban heat island literature.</p>
+    </div>
+  </a>
+  <a class="project-card" href="week7.html">
+    <img class="project-thumb" src="img/Obia_classification.png" alt="Dar es Salaam OBIA land cover classification">
+    <div class="project-body">
+      <div class="project-kicker">Google Earth Engine</div>
+      <div class="project-title">Dar es Salaam Land Cover Classification</div>
+      <p class="project-desc">Sub-pixel spectral unmixing and object-based image classification (SNIC segmentation, CART).</p>
+    </div>
+  </a>
+</div>
+```
 
 ## Contact
 
 - Email: [kabalmaybella@gmail.com](mailto:kabalmaybella@gmail.com)
 - LinkedIn: [linkedin.com/in/bella-kabalmay-577565152](https://www.linkedin.com/in/bella-kabalmay-577565152/)
-- GitHub: [github.com/BellaKabalmay](https://github.com/BellaKabalmay)
