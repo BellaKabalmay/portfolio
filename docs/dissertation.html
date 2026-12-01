@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.6.42">
+<meta name="generator" content="quarto-1.5.57">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -40,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2e4c97a43803ed481078bdef9528fe0e.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -132,8 +132,17 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#key-finding" id="toc-key-finding" class="nav-link" data-scroll-target="#key-finding">Key finding</a></li>
+  <li><a href="#implications" id="toc-implications" class="nav-link" data-scroll-target="#implications">Implications</a></li>
+  <li><a href="#methods-in-brief" id="toc-methods-in-brief" class="nav-link" data-scroll-target="#methods-in-brief">Methods in brief</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -157,11 +166,82 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><em>This page is a placeholder — content pending.</em></p>
-<p><strong>Working title:</strong> To What Extent Does Urban Form Explain the Relationship Between Heat Exposure and Socioeconomic Status? A Decomposition Analysis of Miami-Dade County, Florida.</p>
-<p><strong>MSc Urban Spatial Science, University College London (UCL CASA), 2025–2026</strong></p>
+<p><strong>To What Extent Does Urban Form Explain the Relationship Between Heat Exposure and Socioeconomic Status? A Decomposition Analysis of Miami-Dade County, Florida</strong></p>
+<p>MSc Urban Spatial Science, University College London (UCL CASA), 2025–2026</p>
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<p>Urban heat islands and socioeconomic disparities in heat exposure are each well documented separately, but the physical mechanism connecting them is rarely quantified. This dissertation asks to what extent urban form, vegetation greenness, green space, impervious surface, and building density, explains the gap in heat exposure between high- and low-income neighbourhoods in Miami-Dade County, Florida.</p>
+<p>Using 697 census tracts, Landsat-derived land surface temperature (LST), and income data from the CDC/ATSDR Social Vulnerability Index, the analysis proceeds through descriptive analysis, a significance test, income-stratified regression, and Blinder-Oaxaca decomposition, a statistical method borrowed from labour economics that splits a gap between two groups into how much is explained by differing levels of a characteristic, versus how much is explained by that characteristic having a different effect depending on the group.</p>
+</section>
+<section id="key-finding" class="level2">
+<h2 class="anchored" data-anchor-id="key-finding">Key finding</h2>
+<p>Low-income census tracts in Miami-Dade run <strong>1.97°C hotter</strong> on average than high-income tracts (p &lt; 2.2e-16). Urban form accounts for almost the entire gap, split nearly evenly between two distinct mechanisms:</p>
+<ul>
+<li><strong>48.6%</strong> because low-income tracts simply have worse physical conditions on average, driven overwhelmingly by impervious surface coverage</li>
+<li><strong>51.4%</strong> because the same physical conditions produce a different heat outcome depending on income group, driven overwhelmingly by building density</li>
+</ul>
+<p>In other words, low-income neighbourhoods are not just more paved over, the same amount of built-up density also heats them more than it heats wealthier neighbourhoods, pointing toward differences in construction materials, shading, or thermal admittance as likely explanations.</p>
+<div>
+
+</div>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/dissertation_map_lst.png" class="img-fluid figure-img" data-group="diss"></p>
+<figcaption>Land surface temperature by census tract</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/dissertation_map_income.png" class="img-fluid figure-img" data-group="diss"></p>
+<figcaption>Income classification by census tract</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p>The highest temperatures cluster in the dense, heavily paved urban corridor running north to central Miami-Dade, the same area where low-income tracts are concentrated.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/dissertation_fig_boxplot.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Summer mean LST by income group</figcaption>
+</figure>
+</div>
+<p>A Welch two-sample t-test confirms the gap is statistically robust: low-income tracts average 42.52°C compared to 40.55°C for high-income tracts.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/dissertation_fig_scatter.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Mean LST versus building density, by income group</figcaption>
+</figure>
+</div>
+<p>At the same level of building density, low-income tracts run measurably hotter, the steeper red line shows that density translates into more heat in low-income areas than in high-income ones.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/dissertation_fig_decomposition.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Blinder-Oaxaca decomposition of the LST gap, by variable</figcaption>
+</figure>
+</div>
+<p>Impervious surface (green bars) drives the composition gap; building density (red bars) drives the structural gap, together they account for nearly the entire 1.97°C difference.</p>
+</section>
+<section id="implications" class="level2">
+<h2 class="anchored" data-anchor-id="implications">Implications</h2>
+<p>Because impervious surface drives the composition gap, reducing paved surface coverage in the most heat-exposed, lowest-income tracts is the intervention most directly supported by this evidence. Because building density drives the structural gap, interventions aimed at <em>how</em> densely built neighbourhoods are constructed, building materials, roofing, shading, are likely to yield more heat reduction per unit of density in low-income areas specifically than the same measure applied uniformly. These findings offer a concrete, tract-level input to Miami-Dade County’s own Extreme Heat Action Plan, moving the question from <em>whether</em> poorer neighbourhoods are hotter to specifically <em>how much</em> of that pattern is attributable to physical form, and <em>which</em> elements of urban form matter most.</p>
+</section>
+<section id="methods-in-brief" class="level2">
+<h2 class="anchored" data-anchor-id="methods-in-brief">Methods in brief</h2>
+<ul>
+<li><strong>Data</strong>: Landsat 8/9 (Google Earth Engine) for land surface temperature and NDVI; NLCD for impervious surface; OpenStreetMap for building footprints and green space; CDC/ATSDR Social Vulnerability Index for income classification</li>
+<li><strong>Sample</strong>: 697 census tracts, split at the median into Low-Income (n=349) and High-Income (n=348) groups</li>
+<li><strong>Analysis</strong>: descriptive and spatial analysis → Welch’s t-test → income-stratified OLS regression → Blinder-Oaxaca twofold decomposition (Reimers weighting)</li>
+</ul>
+<p><em>Full R/Google Earth Engine analysis code available on request.</em></p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -246,6 +326,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   });
   clipboard.on('success', onCopySuccess);
   if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
     const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
       text: getTextToCopy,
       container: window.document.getElementById('quarto-embedded-source-code-modal')
@@ -356,6 +438,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       if (window.Quarto?.typesetMath) {
         window.Quarto.typesetMath(note);
       }
+      // TODO in 1.5, we should make sure this works without a callout special case
       if (note.classList.contains("callout")) {
         return note.outerHTML;
       } else {

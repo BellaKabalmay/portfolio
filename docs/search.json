@@ -24,7 +24,7 @@
     "href": "dissertation.html",
     "title": "MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County",
     "section": "",
-    "text": "This page is a placeholder — content pending.\nWorking title: To What Extent Does Urban Form Explain the Relationship Between Heat Exposure and Socioeconomic Status? A Decomposition Analysis of Miami-Dade County, Florida.\nMSc Urban Spatial Science, University College London (UCL CASA), 2025–2026",
+    "text": "Overview\nUrban heat islands and socioeconomic disparities in heat exposure are each well documented separately, but the physical mechanism connecting them is rarely quantified. This dissertation asks to what extent urban form, vegetation greenness, green space, impervious surface, and building density, explains the gap in heat exposure between high- and low-income neighbourhoods in Miami-Dade County, Florida.\nUsing 697 census tracts, Landsat-derived land surface temperature (LST), and income data from the CDC/ATSDR Social Vulnerability Index, the analysis proceeds through descriptive analysis, a significance test, income-stratified regression, and Blinder-Oaxaca decomposition, a statistical method borrowed from labour economics that splits a gap between two groups into how much is explained by differing levels of a characteristic, versus how much is explained by that characteristic having a different effect depending on the group.",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County</span>"
     ]
@@ -137,6 +137,36 @@
     "text": "References\nFoody, G.M., 2004. Sub-Pixel Methods in Remote Sensing, in: Jong, S.M.D., Meer, F.D.V. der (Eds.), Remote Sensing Image Analysis: Including The Spatial Domain, Remote Sensing and Digital Image Processing. Springer Netherlands, Dordrecht, pp. 37–49.\nMatarira, D., Mutanga, O., Naidu, M., Vizzari, M., 2023. Object-Based Informal Settlement Mapping in Google Earth Engine Using the Integration of Sentinel-1, Sentinel-2, and PlanetScope Satellite Data. Land 12, 99.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Dar es Salaam Land Cover Classification</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation.html#key-finding",
+    "href": "dissertation.html#key-finding",
+    "title": "MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County",
+    "section": "Key finding",
+    "text": "Key finding\nLow-income census tracts in Miami-Dade run 1.97°C hotter on average than high-income tracts (p &lt; 2.2e-16). Urban form accounts for almost the entire gap, split nearly evenly between two distinct mechanisms:\n\n48.6% because low-income tracts simply have worse physical conditions on average, driven overwhelmingly by impervious surface coverage\n51.4% because the same physical conditions produce a different heat outcome depending on income group, driven overwhelmingly by building density\n\nIn other words, low-income neighbourhoods are not just more paved over, the same amount of built-up density also heats them more than it heats wealthier neighbourhoods, pointing toward differences in construction materials, shading, or thermal admittance as likely explanations.\n\n\n\n\n\n\n\n\n\nLand surface temperature by census tract\n\n\n\n\n\n\n\nIncome classification by census tract\n\n\n\n\n\nThe highest temperatures cluster in the dense, heavily paved urban corridor running north to central Miami-Dade, the same area where low-income tracts are concentrated.\n\n\n\nSummer mean LST by income group\n\n\nA Welch two-sample t-test confirms the gap is statistically robust: low-income tracts average 42.52°C compared to 40.55°C for high-income tracts.\n\n\n\nMean LST versus building density, by income group\n\n\nAt the same level of building density, low-income tracts run measurably hotter, the steeper red line shows that density translates into more heat in low-income areas than in high-income ones.\n\n\n\nBlinder-Oaxaca decomposition of the LST gap, by variable\n\n\nImpervious surface (green bars) drives the composition gap; building density (red bars) drives the structural gap, together they account for nearly the entire 1.97°C difference.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation.html#implications",
+    "href": "dissertation.html#implications",
+    "title": "MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County",
+    "section": "Implications",
+    "text": "Implications\nBecause impervious surface drives the composition gap, reducing paved surface coverage in the most heat-exposed, lowest-income tracts is the intervention most directly supported by this evidence. Because building density drives the structural gap, interventions aimed at how densely built neighbourhoods are constructed, building materials, roofing, shading, are likely to yield more heat reduction per unit of density in low-income areas specifically than the same measure applied uniformly. These findings offer a concrete, tract-level input to Miami-Dade County’s own Extreme Heat Action Plan, moving the question from whether poorer neighbourhoods are hotter to specifically how much of that pattern is attributable to physical form, and which elements of urban form matter most.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County</span>"
+    ]
+  },
+  {
+    "objectID": "dissertation.html#methods-in-brief",
+    "href": "dissertation.html#methods-in-brief",
+    "title": "MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County",
+    "section": "Methods in brief",
+    "text": "Methods in brief\n\nData: Landsat 8/9 (Google Earth Engine) for land surface temperature and NDVI; NLCD for impervious surface; OpenStreetMap for building footprints and green space; CDC/ATSDR Social Vulnerability Index for income classification\nSample: 697 census tracts, split at the median into Low-Income (n=349) and High-Income (n=348) groups\nAnalysis: descriptive and spatial analysis → Welch’s t-test → income-stratified OLS regression → Blinder-Oaxaca twofold decomposition (Reimers weighting)\n\nFull R/Google Earth Engine analysis code available on request.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>MSc Dissertation: Urban Heat and Socioeconomic Inequality in Miami-Dade County</span>"
     ]
   }
 ]
