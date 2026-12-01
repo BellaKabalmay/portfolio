@@ -7,7 +7,7 @@ Land cover mapping across Kepulauan Tanimbar (Maluku, Indonesia) using Google Ea
 ## Key Finding
 
 ::: {.key-finding}
-Of the **4,432.49 km²** mapped, **tree cover accounts for 84.8%**, with mangroves (8.4%) and grassland (5.7%) a distant second and third. The remaining six classes combined, including built-up and cropland, account for **less than 1.1%** of the total area, an island group with a largely intact natural landscape and very limited development pressure.
+Of the **4,432.49 km²** mapped, **tree cover accounts for 84.8%**, with mangroves (8.4%) and grassland (5.7%) a distant second and third. Comparing against the 2020 edition of the same product, **186.6 km² (4.2% of the total area) changed classification** between the two years: tree cover's share rose 1.7 percentage points while mangrove's share fell 1.2 points (from 9.7% to 8.4%). ESA documents that the 2020 and 2021 editions used different classification algorithm versions, so part of this apparent change may reflect algorithmic differences rather than real land cover change, a caveat kept in mind below.
 :::
 
 ## Results
@@ -20,15 +20,34 @@ Tree cover (dark green) dominates almost the entire main island; mangroves (ligh
 
 Tree cover, mangroves, and grassland together account for nearly 99% of the mapped area.
 
+![Class share change, 2020 → 2021](img/tanimbar_change_chart.png){width="85%"}
+
+Tree cover and permanent water gained share between 2020 and 2021; every other class, most notably mangroves, lost share.
+
+**Area and share by class (2021)**
+
+| Class | Area (km²) | Share |
+|---|---|---|
+| Tree cover | 3,757.20 | 84.77% |
+| Mangroves | 373.98 | 8.44% |
+| Grassland | 253.95 | 5.73% |
+| Permanent water bodies | 32.93 | 0.74% |
+| Built-up | 9.38 | 0.21% |
+| Bare / sparse vegetation | 2.34 | 0.05% |
+| Cropland | 1.42 | 0.03% |
+| Herbaceous wetland | 1.26 | 0.03% |
+| Shrubland | 0.03 | 0.00% |
+
 ## Implications
 
-As a global product, ESA WorldCover was not locally ground-truthed for Tanimbar specifically, so boundary precision between similar classes (e.g. mangrove vs. swamp forest) should be read with some caution, and the single-year (2021) snapshot does not capture change over time. Even so, island-group statistics like these have direct use in regional spatial planning and coastal conservation prioritisation, especially for tracking mangrove extent as a nature-based coastal defence. Publishing the result as a public, interactive GEE App also makes it usable by local government or conservation stakeholders without GIS software of their own.
+As a global product, ESA WorldCover was not locally ground-truthed for Tanimbar specifically, so boundary precision between similar classes (e.g. mangrove vs. swamp forest) should be read with some caution. Even so, island-group statistics like these have direct use in regional spatial planning and coastal conservation prioritisation, especially for tracking mangrove extent as a nature-based coastal defence. Publishing the result as a public, interactive GEE App also makes it usable by local government or conservation stakeholders without GIS software of their own. Comparing the 2020 and 2021 editions also gives a first, approximate look at year-on-year change, most notably in mangrove extent, though this should be read alongside ESA's own caution that algorithm-version differences between the two editions can produce apparent change that is not real.
 
 ## Methods in brief
 
 - **Data**: ESA WorldCover 2021 (10 m resolution), 9 land cover classes
 - **Method**: AOI defined from the Kepulauan Tanimbar administrative boundary → clip raster → per-class area and percentage via GEE reducers → published as a public GEE App
-- **Key caveat**: global product, not locally validated; single-year snapshot
+- **Change check**: compared against ESA WorldCover 2020 (v100); 186.6 km² (4.2%) changed class, methodologically caveated per ESA's own guidance on comparing the two product versions
+- **Key caveat**: global product, not locally validated; apparent 2020-2021 change may partly reflect algorithm differences, not real land cover change
 
 ## Links & Resources
 
