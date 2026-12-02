@@ -45,8 +45,8 @@ Experienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatia
     <img class="project-thumb" src="img/tanimbar_landcover_map.png" alt="Kepulauan Tanimbar land cover map">
     <div class="project-body">
       <div class="project-kicker">Google Earth Engine</div>
-      <div class="project-title">Kepulauan Tanimbar Land Cover Analysis</div>
-      <p class="project-desc">Island-group land cover mapping with ESA WorldCover 2021, published as an interactive GEE App.</p>
+      <div class="project-title">Kepulauan Tanimbar: Multi-temporal Land Cover Monitoring</div>
+      <p class="project-desc">Island-group land cover mapping with ESA WorldCover, tracking class-level change between the 2020 and 2021 editions.</p>
     </div>
   </a>
 </div>

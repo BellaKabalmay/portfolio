@@ -1,13 +1,15 @@
-# Kepulauan Tanimbar Land Cover Analysis
+# Kepulauan Tanimbar: Multi-temporal Land Cover Monitoring
 
 ## Overview
 
-Land cover mapping across Kepulauan Tanimbar (Maluku, Indonesia) using Google Earth Engine and ESA WorldCover 2021, supporting regional planning and coastal (mangrove) conservation. Completed as part of an expert-led geoscience training programme (Geoaccess Indonesia, August 2026).
+Land cover mapping and year-on-year change monitoring across Kepulauan Tanimbar (Maluku, Indonesia) using Google Earth Engine and ESA WorldCover (2020 and 2021 editions), supporting regional planning and coastal (mangrove) conservation. Completed as part of an expert-led geoscience training programme (Geoaccess Indonesia, August 2026).
 
 ## Key Finding
 
 ::: {.key-finding}
-Of the **4,432.49 km²** mapped, **tree cover accounts for 84.8%**, with mangroves (8.4%) and grassland (5.7%) a distant second and third. Comparing against the 2020 edition of the same product, **186.6 km² (4.2% of the total area) changed classification** between the two years: tree cover's share rose 1.7 percentage points while mangrove's share fell 1.2 points (from 9.7% to 8.4%). ESA documents that the 2020 and 2021 editions used different classification algorithm versions, so part of this apparent change may reflect algorithmic differences rather than real land cover change, a caveat kept in mind below.
+- Of the **4,432.49 km²** mapped, **tree cover accounts for 84.8%**, with mangroves (8.4%) and grassland (5.7%) a distant second and third.
+- Comparing against the 2020 edition of the same product, **186.6 km² (4.2%) changed classification**, and the changed pixels trace the coastline almost exactly rather than scattering across the interior — consistent with a shift at the vegetation boundary nearest the coast, not random noise.
+- Of the mangrove class specifically, **86.8% persisted** between 2020 and 2021. Of the **13.2% that didn't**, **87.5% was reclassified as tree cover** and only 10.1% as open water. Since mangrove and tree cover are both dense woody vegetation, this pattern is more consistent with a classification-boundary shift between ESA's two algorithm versions than with real mangrove clearing.
 :::
 
 ## Results
@@ -38,16 +40,45 @@ Tree cover and permanent water gained share between 2020 and 2021; every other c
 | Herbaceous wetland | 1.26 | 0.03% |
 | Shrubland | 0.03 | 0.00% |
 
+![Where land cover changed, 2020 → 2021](img/tanimbar_change_map.png){width="85%"}
+
+Changed pixels (red) concentrate almost entirely along the coastline, tracing its shape closely rather than scattering across the interior — a pattern more consistent with a shift at the coastal vegetation boundary than with random classification noise.
+
+![Mangrove persistence, loss, and gain, 2020 → 2021](img/tanimbar_mangrove_transition.png){width="85%"}
+
+Most of the mangrove fringe (green) persisted between editions; the loss (red) is concentrated at the outer edge of the mangrove extent, not scattered throughout it.
+
+**Mangrove, 2020 → 2021**
+
+| Status | Area (km²) | Share of 2020 mangrove |
+|---|---|---|
+| Persisted | 371.33 | 86.8% |
+| Lost (reclassified) | 56.73 | 13.2% |
+| Gained (new in 2021) | 2.65 | — |
+
+**What the lost mangrove area became**
+
+| New class (2021) | Area (km²) | Share of the loss |
+|---|---|---|
+| Tree cover | 49.63 | 87.5% |
+| Permanent water bodies | 5.73 | 10.1% |
+| Herbaceous wetland | 0.70 | 1.2% |
+| Grassland | 0.42 | 0.7% |
+| Bare / sparse vegetation | 0.24 | 0.4% |
+| Other (Built-up, Cropland, Shrubland) | ~0.01 | ~0.0% |
+
 ## Implications
 
-As a global product, ESA WorldCover was not locally ground-truthed for Tanimbar specifically, so boundary precision between similar classes (e.g. mangrove vs. swamp forest) should be read with some caution. Even so, island-group statistics like these have direct use in regional spatial planning and coastal conservation prioritisation, especially for tracking mangrove extent as a nature-based coastal defence. Publishing the result as a public, interactive GEE App also makes it usable by local government or conservation stakeholders without GIS software of their own. Comparing the 2020 and 2021 editions also gives a first, approximate look at year-on-year change, most notably in mangrove extent, though this should be read alongside ESA's own caution that algorithm-version differences between the two editions can produce apparent change that is not real.
+As a global product, ESA WorldCover was not locally ground-truthed for Tanimbar specifically, so boundary precision between similar classes (e.g. mangrove vs. swamp forest) should be read with some caution. Even so, island-group statistics like these have direct use in regional spatial planning and coastal conservation prioritisation, especially for tracking mangrove extent as a nature-based coastal defence. Publishing the result as a public, interactive GEE App also makes it usable by local government or conservation stakeholders without GIS software of their own. Comparing the 2020 and 2021 editions also gives a first, approximate look at year-on-year change: the often-cited "mangrove declined 1.2 percentage points" figure needs careful reading, since 87.5% of that apparent loss was reclassified as tree cover rather than genuinely cleared or converted, consistent with ESA's own caution that algorithm-version differences between editions can produce apparent change that is not real. The smaller 10.1% reclassified as open water is more consistent with genuine coastal change (e.g. erosion or inundation) and would be the priority for ground-truthing if resources allow.
 
 ## Methods in brief
 
 - **Data**: ESA WorldCover 2021 (10 m resolution), 9 land cover classes
 - **Method**: AOI defined from the Kepulauan Tanimbar administrative boundary → clip raster → per-class area and percentage via GEE reducers → published as a public GEE App
 - **Change check**: compared against ESA WorldCover 2020 (v100); 186.6 km² (4.2%) changed class, methodologically caveated per ESA's own guidance on comparing the two product versions
-- **Key caveat**: global product, not locally validated; apparent 2020-2021 change may partly reflect algorithm differences, not real land cover change
+- **Spatial change check**: mapped exactly which pixels changed classification; changed pixels concentrate almost entirely along the coastline rather than scattering across the interior
+- **Mangrove transition analysis**: decomposed the mangrove class into persisted/lost/gained; of the area that lost its mangrove label, 87.5% was reclassified as tree cover and 10.1% as open water
+- **Key caveat**: global product, not locally validated; the spatial pattern and class breakdown of the 2020-2021 change both point to a classification-boundary shift as the dominant driver, not real mangrove clearing, though the smaller water-reclassified share may reflect genuine coastal change
 
 ## Links & Resources
 
