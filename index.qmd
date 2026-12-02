@@ -37,8 +37,8 @@ Experienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatia
     <img class="project-thumb" src="img/Obia_classification.png" alt="Dar es Salaam OBIA land cover classification">
     <div class="project-body">
       <div class="project-kicker">Google Earth Engine</div>
-      <div class="project-title">Dar es Salaam Land Cover Classification</div>
-      <p class="project-desc">Sub-pixel spectral unmixing and object-based image classification (SNIC segmentation, CART).</p>
+      <div class="project-title">Dar es Salaam: Classification Method Comparison</div>
+      <p class="project-desc">Spectral unmixing vs. object-based classification (CART, Random Forest), validated against held-out test polygons.</p>
     </div>
   </a>
   <a class="project-card" href="tanimbar.html">
