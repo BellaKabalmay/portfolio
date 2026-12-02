@@ -1,0 +1,49 @@
+# London KSI Accidents: Population-Adjusted Spatial Clustering Analysis
+
+## Overview
+
+Spatial clustering analysis of Killed or Seriously Injured (KSI) traffic casualties across London (2024), using Global and Local Moran's I at the MSOA level. Raw casualty counts are normalized by resident population to produce incidence rates per 100,000 people, reframing the analysis from simply where casualties occurred to where risk is concentrated relative to who actually lives there.
+
+## Key Finding
+
+::: {.key-finding}
+- KSI incidence rates show significant positive spatial autocorrelation (**Global Moran's I = 0.362, p < 2.2e-16**), confirming that casualties cluster rather than distribute randomly across London.
+- Local Moran's I (LISA) identifies **52 of 1,002 MSOAs (5.2%)** as a statistically significant High-High cluster, concentrated in central London, with no Low-Low clusters found.
+- The incidence rate ranges from **0 to 702.6 per 100,000 residents** against a citywide mean of **40.9**, meaning a single MSOA's rate is over 17 times the average.
+- Normalizing by population changes the picture from a simple count of where casualties occurred to where risk is concentrated relative to who actually lives there.
+:::
+
+## Results
+
+![Spatial distribution of KSI accidents, London (2024)](img/ksi_points_map.png){width="85%"}
+
+Individual KSI casualty locations concentrate visibly in central London, though a purely visual read cannot confirm statistical significance.
+
+![KSI incidence rate by MSOA](img/ksi_rate_choropleth.png){width="85%"}
+
+Normalizing by resident population reframes the pattern: rate, not raw count, is what matters for targeting intervention.
+
+![Local Moran's I (LISA) clusters of KSI incidence rate](img/ksi_lisa_map.png){width="85%"}
+
+A single, spatially contiguous High-High cluster emerges in central London, with two smaller satellite clusters; no Low-Low clusters are statistically significant anywhere in London.
+
+**Summary statistics**
+
+| Metric | Value |
+|---|---|
+| Total KSI casualties (2024) | 3,596 |
+| MSOAs analyzed | 1,002 |
+| Mean incidence rate | 40.9 per 100,000 |
+| Max incidence rate | 702.6 per 100,000 |
+| Global Moran's I | 0.362 (p < 0.001) |
+| High-High cluster MSOAs | 52 (5.2%) |
+
+## Implications
+
+The High-High cluster in central London gives TfL a directly usable basis for prioritizing Vision Zero intervention areas. Two caveats apply, though: the incidence rate is normalized by resident population rather than traffic volume or commuter exposure, so a high-through-traffic MSOA with few residents could be under-represented, and the clustering result is descriptive rather than causal.
+
+## Methods in brief
+
+Data sources are TfL casualty data (2024), ONS MSOA boundaries (2021), and ONS mid-2022 MSOA population estimates. The method spatially joins KSI points to MSOAs, computes incidence rate per 100,000 residents, and runs Global and Local Moran's I (LISA) with queen contiguity spatial weights. The key caveat is that the analysis is population-normalized, not exposure-normalized, since traffic volume isn't available, and the results are descriptive, not causal.
+
+*Full R Markdown analysis available on request.*

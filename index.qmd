@@ -49,6 +49,14 @@ Experienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatia
       <p class="project-desc">Island-group land cover mapping with ESA WorldCover, tracking class-level change between the 2020 and 2021 editions.</p>
     </div>
   </a>
+  <a class="project-card" href="ksi_london.html">
+    <img class="project-thumb" src="img/ksi_lisa_map.png" alt="London KSI accidents LISA cluster map">
+    <div class="project-body">
+      <div class="project-kicker">R / Spatial Statistics</div>
+      <div class="project-title">London KSI Accidents: Population-Adjusted Spatial Clustering</div>
+      <p class="project-desc">Global and Local Moran's I on population-normalized traffic casualty rates, identifying priority areas for TfL's Vision Zero program.</p>
+    </div>
+  </a>
 </div>
 ```
 

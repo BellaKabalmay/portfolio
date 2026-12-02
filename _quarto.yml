@@ -11,6 +11,7 @@ book:
     - week8-9.qmd
     - week7.qmd
     - tanimbar.qmd
+    - ksi_london.qmd
 
 format:
   html:
