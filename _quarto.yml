@@ -1,10 +1,14 @@
 project:
   type: book
   output-dir: docs
+  resources:
+    - img/og-share.png
 
 book:
   title: "Bella Chyntia Kabalmay: GIS & Remote Sensing Portfolio"
   author: "Bella Chyntia Kabalmay"
+  description: "Land cover classification, urban heat analysis, and spatial statistics using Google Earth Engine, Python, and R."
+  favicon: img/favicon.png
   chapters:
     - index.qmd
     - dissertation.qmd
@@ -21,6 +25,7 @@ format:
     css: styles-book.css
     documentclass: scrreprt
     number-sections: false
+    include-in-header: _head-meta.html
 
 editor: visual
 

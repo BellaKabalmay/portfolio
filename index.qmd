@@ -50,7 +50,7 @@ Experienced with Google Earth Engine, QGIS, ArcGIS, and Python/R-based geospatia
     </div>
   </a>
   <a class="project-card" href="ksi_london.html">
-    <img class="project-thumb" src="img/ksi_lisa_map.png" alt="London KSI accidents LISA cluster map">
+    <img class="project-thumb" src="img/ksi_rate_choropleth.png" alt="London KSI incidence rate choropleth map">
     <div class="project-body">
       <div class="project-kicker">R / Spatial Statistics</div>
       <div class="project-title">London KSI Accidents: Population-Adjusted Spatial Clustering</div>
