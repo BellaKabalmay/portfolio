@@ -4,6 +4,34 @@
 
 MSc Urban Spatial Science, University College London (UCL CASA), 2025–2026
 
+```{=html}
+<div class="project-meta">
+  <div><span>Track</span>Geospatial &amp; Remote Sensing</div>
+  <div><span>Study area</span>Miami-Dade County, Florida, USA</div>
+  <div><span>Data</span>Landsat 8/9, NLCD, OSM, CDC SVI</div>
+  <div><span>Tools</span>R, Google Earth Engine</div>
+</div>
+
+<div class="kpi-row">
+  <div class="kpi-tile">
+    <div class="kpi-value">1.97°C</div>
+    <div class="kpi-label">Heat gap<br><span>low- vs. high-income tracts</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">697</div>
+    <div class="kpi-label">Census tracts<br><span>analysed, split at median income</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">48.6%</div>
+    <div class="kpi-label">Composition effect<br><span>driven by impervious surface</span></div>
+  </div>
+  <div class="kpi-tile kpi-warn">
+    <div class="kpi-value">51.4%</div>
+    <div class="kpi-label">Structural effect<br><span>driven by building density</span></div>
+  </div>
+</div>
+```
+
 ## Overview
 
 Urban heat islands and socioeconomic disparities in heat exposure are each well documented separately, but the physical mechanism connecting them is rarely quantified. This dissertation asks to what extent urban form, vegetation greenness, green space, impervious surface, and building density, explains the gap in heat exposure between high- and low-income neighbourhoods in Miami-Dade County, Florida.

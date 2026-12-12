@@ -1,5 +1,33 @@
 # Kepulauan Tanimbar: Multi-temporal Land Cover Monitoring
 
+```{=html}
+<div class="project-meta">
+  <div><span>Track</span>Geospatial &amp; Remote Sensing</div>
+  <div><span>Study area</span>Kepulauan Tanimbar, Maluku, Indonesia</div>
+  <div><span>Data</span>ESA WorldCover 2020 and 2021 (10 m)</div>
+  <div><span>Tools</span>Google Earth Engine, GEE App</div>
+</div>
+
+<div class="kpi-row">
+  <div class="kpi-tile">
+    <div class="kpi-value">4,432 km²</div>
+    <div class="kpi-label">Area mapped<br><span>9 land cover classes</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">84.8%</div>
+    <div class="kpi-label">Tree cover<br><span>dominant class</span></div>
+  </div>
+  <div class="kpi-tile kpi-warn">
+    <div class="kpi-value">4.2%</div>
+    <div class="kpi-label">Changed class<br><span>186.6 km², 2020 to 2021</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">86.8%</div>
+    <div class="kpi-label">Mangrove persisted<br><span>2020 to 2021</span></div>
+  </div>
+</div>
+```
+
 ## Overview
 
 Land cover mapping and year-on-year change monitoring across Kepulauan Tanimbar (Maluku, Indonesia) using Google Earth Engine and ESA WorldCover (2020 and 2021 editions), supporting regional planning and coastal (mangrove) conservation. Completed as part of an expert-led geoscience training programme (Geoaccess Indonesia, August 2026).
@@ -8,7 +36,7 @@ Land cover mapping and year-on-year change monitoring across Kepulauan Tanimbar 
 
 ::: {.key-finding}
 - Of the **4,432.49 km²** mapped, **tree cover accounts for 84.8%**, with mangroves (8.4%) and grassland (5.7%) a distant second and third.
-- Comparing against the 2020 edition of the same product, **186.6 km² (4.2%) changed classification**, and the changed pixels trace the coastline almost exactly rather than scattering across the interior — consistent with a shift at the vegetation boundary nearest the coast, not random noise.
+- Comparing against the 2020 edition of the same product, **186.6 km² (4.2%) changed classification**, and the changed pixels trace the coastline almost exactly rather than scattering across the interior, consistent with a shift at the vegetation boundary nearest the coast, not random noise.
 - Of the mangrove class specifically, **86.8% persisted** between 2020 and 2021. Of the **13.2% that didn't**, **87.5% was reclassified as tree cover** and only 10.1% as open water. Since mangrove and tree cover are both dense woody vegetation, this pattern is more consistent with a classification-boundary shift between ESA's two algorithm versions than with real mangrove clearing.
 :::
 
@@ -42,7 +70,7 @@ Tree cover and permanent water gained share between 2020 and 2021; every other c
 
 ![Where land cover changed, 2020 → 2021](img/tanimbar_change_map.png){width="85%"}
 
-Changed pixels (red) concentrate almost entirely along the coastline, tracing its shape closely rather than scattering across the interior — a pattern more consistent with a shift at the coastal vegetation boundary than with random classification noise.
+Changed pixels (red) concentrate almost entirely along the coastline, tracing its shape closely rather than scattering across the interior, a pattern more consistent with a shift at the coastal vegetation boundary than with random classification noise.
 
 ![Mangrove persistence, loss, and gain, 2020 → 2021](img/tanimbar_mangrove_transition.png){width="85%"}
 
@@ -54,7 +82,7 @@ Most of the mangrove fringe (green) persisted between editions; the loss (red) i
 |---|---|---|
 | Persisted | 371.33 | 86.8% |
 | Lost (reclassified) | 56.73 | 13.2% |
-| Gained (new in 2021) | 2.65 | — |
+| Gained (new in 2021) | 2.65 | n/a |
 
 **What the lost mangrove area became**
 
@@ -83,4 +111,3 @@ As a global product, ESA WorldCover was not locally ground-truthed for Tanimbar 
 ## Links & Resources
 
 - [Interactive GEE App (map, legend, chart)](https://kabalmaybella.users.earthengine.app/view/tutupan-lahan-kepulauan-tanimbar)
-- [Google Earth Engine code editor (full script)](https://code.earthengine.google.com/e870262efcb743b13b4dca5740275ccc)

@@ -1,5 +1,33 @@
 # Dar es Salaam: Classification Method Comparison & Accuracy Assessment
 
+```{=html}
+<div class="project-meta">
+  <div><span>Track</span>Geospatial &amp; Remote Sensing</div>
+  <div><span>Study area</span>Dar es Salaam, Tanzania</div>
+  <div><span>Data</span>Landsat 8 Level 2</div>
+  <div><span>Tools</span>Google Earth Engine</div>
+</div>
+
+<div class="kpi-row">
+  <div class="kpi-tile">
+    <div class="kpi-value">83.5%</div>
+    <div class="kpi-label">Best overall accuracy<br><span>OBIA + Random Forest</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">0.61</div>
+    <div class="kpi-label">Kappa coefficient<br><span>Random Forest, test polygons</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">100%</div>
+    <div class="kpi-label">Urban class accuracy<br><span>OBIA (CART)</span></div>
+  </div>
+  <div class="kpi-tile kpi-warn">
+    <div class="kpi-value">56.4%</div>
+    <div class="kpi-label">Pixel agreement<br><span>hard classification vs. OBIA</span></div>
+  </div>
+</div>
+```
+
 ## Overview
 
 Three classification approaches, sub-pixel spectral unmixing, object-based image analysis (OBIA) with a CART classifier, and OBIA with a Random Forest classifier, applied to Landsat 8 imagery of Dar es Salaam, Tanzania, in Google Earth Engine. All three resolve the scene into three classes: urban, vegetation, and water, with both OBIA classifiers additionally validated against an independent set of held-out test polygons.

@@ -5,23 +5,25 @@ project:
     - img/og-share.png
 
 book:
-  title: "Bella Chyntia Kabalmay: GIS & Remote Sensing Portfolio"
+  title: "Bella Chyntia Kabalmay: Geospatial & Data Analytics Portfolio"
   author: "Bella Chyntia Kabalmay"
-  description: "Land cover classification, urban heat analysis, and spatial statistics using Google Earth Engine, Python, and R."
+  description: "Turning spatial and tabular data into clear, evidence-based decisions. Remote sensing, spatial statistics, and data analytics projects."
   favicon: img/favicon.png
   chapters:
     - index.qmd
-    - dissertation.qmd
-    - week8-9.qmd
-    - week7.qmd
-    - tanimbar.qmd
-    - ksi_london.qmd
+    - part: "Geospatial & Remote Sensing"
+      chapters:
+        - dissertation.qmd
+        - week8-9.qmd
+        - week7.qmd
+        - tanimbar.qmd
+        - ksi_london.qmd
 
 format:
   html:
     theme:
-      - cosmo
-      - brand
+      light: [cosmo, light.scss]
+      dark: [darkly, navy.scss]
     css: styles-book.css
     documentclass: scrreprt
     number-sections: false

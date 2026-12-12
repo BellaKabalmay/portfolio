@@ -1,5 +1,33 @@
 # London KSI Accidents: Population-Adjusted Spatial Clustering Analysis
 
+```{=html}
+<div class="project-meta">
+  <div><span>Track</span>Geospatial &amp; Remote Sensing</div>
+  <div><span>Study area</span>Greater London, UK (MSOA level)</div>
+  <div><span>Data</span>TfL casualties 2024, ONS population</div>
+  <div><span>Tools</span>R, R Markdown</div>
+</div>
+
+<div class="kpi-row">
+  <div class="kpi-tile">
+    <div class="kpi-value">0.362</div>
+    <div class="kpi-label">Global Moran's I<br><span>p &lt; 2.2e-16</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">52</div>
+    <div class="kpi-label">High-High MSOAs<br><span>of 1,002 (5.2%)</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">40.9</div>
+    <div class="kpi-label">Mean KSI rate<br><span>per 100,000 residents</span></div>
+  </div>
+  <div class="kpi-tile kpi-warn">
+    <div class="kpi-value">17×</div>
+    <div class="kpi-label">Peak vs. mean<br><span>highest MSOA: 702.6</span></div>
+  </div>
+</div>
+```
+
 ## Overview
 
 Spatial clustering analysis of Killed or Seriously Injured (KSI) traffic casualties across London (2024), using Global and Local Moran's I at the MSOA level. Raw casualty counts are normalized by resident population to produce incidence rates per 100,000 people, reframing the analysis from simply where casualties occurred to where risk is concentrated relative to who actually lives there.

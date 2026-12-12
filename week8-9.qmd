@@ -1,5 +1,33 @@
 # Jakarta Land Surface Temperature & Heat Index Analysis
 
+```{=html}
+<div class="project-meta">
+  <div><span>Track</span>Geospatial &amp; Remote Sensing</div>
+  <div><span>Study area</span>Central Jakarta, Indonesia</div>
+  <div><span>Data</span>Landsat 8, MODIS Terra/Aqua</div>
+  <div><span>Tools</span>Google Earth Engine</div>
+</div>
+
+<div class="kpi-row">
+  <div class="kpi-tile">
+    <div class="kpi-value">~9.4°C</div>
+    <div class="kpi-label">Heat index spread<br><span>coolest 40% vs. hottest 1%</span></div>
+  </div>
+  <div class="kpi-tile kpi-warn">
+    <div class="kpi-value">+2.5°C</div>
+    <div class="kpi-label">Surrounding 5 km buffer<br><span>hotter than Jakarta Pusat</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">38.99°C</div>
+    <div class="kpi-label">Mean LST, 2023<br><span>MODIS annual record</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">5</div>
+    <div class="kpi-label">Heat index classes<br><span>percentile-based, 1 km grid</span></div>
+  </div>
+</div>
+```
+
 ## Overview
 
 Landsat 8 and MODIS satellite thermal data used to map land surface temperature (LST) and urban heat in Central Jakarta: a single-date heat index (Landsat 8) and a 2023 multi-year time series (MODIS Terra/Aqua).
