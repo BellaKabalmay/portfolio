@@ -18,6 +18,10 @@ book:
         - week7.qmd
         - tanimbar.qmd
         - ksi_london.qmd
+    - part: "Data Analytics & BI"
+      chapters:
+        - energy_asean.qmd
+        - maluku_education.qmd
 
 format:
   html:

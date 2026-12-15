@@ -16,7 +16,7 @@
 
 <div class="stat-row">
   <div class="stat-tile">
-    <div class="stat-value">5</div>
+    <div class="stat-value">7</div>
     <div class="stat-label">Published analysis projects</div>
   </div>
   <div class="stat-tile">
@@ -47,7 +47,7 @@
     <div>
       <div class="track-title">Data Analytics &amp; BI</div>
       <p class="track-desc">SQL, dashboards, and statistical analysis of tabular data for business and policy questions.</p>
-      <div class="track-meta"><span class="pill pill-progress">In progress</span> View section →</div>
+      <div class="track-meta">2 projects · more in progress · View section →</div>
     </div>
   </a>
 </div>
@@ -108,15 +108,34 @@
 ## Data Analytics & BI {#data-analytics}
 
 ```{=html}
+<div class="project-grid">
+  <a class="project-card" href="energy_asean.html">
+    <img class="project-thumb thumb-contain" src="img/energy_indonesia_trend.png" alt="Indonesia electricity mix trend chart">
+    <div class="project-body">
+      <div class="project-kicker">SQL / R</div>
+      <div class="project-title">Indonesia's Electricity Transition: A SQL Analysis of ASEAN Power Data</div>
+      <p class="project-desc">Four SQL queries on 23,000+ rows of energy data show coal supplied 71% of Indonesia's new electricity since 2000, leaving it the most carbon-intensive grid among five ASEAN peers.</p>
+      <div class="tag-row"><span class="tag">SQL</span><span class="tag">R</span><span class="tag">ggplot2</span><span class="tag">Public data</span></div>
+    </div>
+  </a>
+  <a class="project-card" href="maluku_education.html">
+    <img class="project-thumb thumb-contain" src="img/maluku_density_vs_rls.png" alt="Maluku population density vs mean years of schooling chart">
+    <div class="project-body">
+      <div class="project-kicker">R / Statistics</div>
+      <div class="project-title">Education Inequality in Maluku: Density, Poverty and Schooling</div>
+      <p class="project-desc">Regression and PCA on BPS data for 11 districts: density and poverty explain 86% of the variation in adult schooling, with density the only significant driver.</p>
+      <div class="tag-row"><span class="tag">R</span><span class="tag">Regression</span><span class="tag">PCA</span><span class="tag">Data quality</span></div>
+    </div>
+  </a>
+</div>
+
 <div class="progress-panel">
   <div class="progress-head">
     <span class="pill pill-progress">In progress</span>
     <span class="progress-title">Google Data Analytics Professional Certificate</span>
   </div>
-  <p>Building hands-on skills in SQL, spreadsheets, Tableau, and R for business-focused analysis. Projects will be published here as they are completed, starting with:</p>
+  <p>Building hands-on skills in SQL, spreadsheets, Tableau, and R for business-focused analysis. More projects will be published here as they are completed:</p>
   <ol class="progress-list">
-    <li><strong>Education inequality in Maluku:</strong> regression, correlation, and PCA on regional BPS statistics.</li>
-    <li><strong>SQL case study:</strong> answering concrete questions from a public dataset, with queries and findings.</li>
     <li><strong>Interactive dashboard:</strong> a Tableau dashboard built from cleaned public data.</li>
     <li><strong>Certificate capstone project.</strong></li>
   </ol>

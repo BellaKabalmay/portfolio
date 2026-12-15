@@ -1,0 +1,74 @@
+# Indonesia's Electricity Transition: A SQL Analysis of ASEAN Power Data
+
+```{=html}
+<div class="project-meta">
+  <div><span>Track</span>Data Analytics &amp; BI</div>
+  <div><span>Scope</span>Indonesia vs. Vietnam, Thailand, Malaysia, Philippines</div>
+  <div><span>Data</span>Our World in Data energy dataset, 2000 to 2024</div>
+  <div><span>Tools</span>SQL (SQLite), R, ggplot2</div>
+</div>
+
+<div class="kpi-row">
+  <div class="kpi-tile">
+    <div class="kpi-value">61.5%</div>
+    <div class="kpi-label">Coal share of electricity<br><span>Indonesia 2024, up from 34.7% in 2000</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">71%</div>
+    <div class="kpi-label">Of new generation from coal<br><span>Indonesia, 2000 to 2024</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">680</div>
+    <div class="kpi-label">gCO2e per kWh<br><span>highest of the five countries</span></div>
+  </div>
+  <div class="kpi-tile kpi-warn">
+    <div class="kpi-value">0.49%</div>
+    <div class="kpi-label">Solar + wind share<br><span>vs. 12.72% in Vietnam</span></div>
+  </div>
+</div>
+```
+
+## Overview
+
+Indonesia has committed to an energy transition, but how does its power sector actually compare with its regional peers? This project loads the Our World in Data energy dataset (23,000+ country-year rows, 130 variables) into a SQL database and uses four queries to compare the electricity mix of Indonesia with four other large ASEAN economies: Vietnam, Thailand, Malaysia and the Philippines. Results are visualised in R.
+
+The analysis asks three business-style questions: what each country's power mix looks like today, how Indonesia's mix changed as its demand grew, and how far each country has moved toward solar and wind.
+
+## Key Findings
+
+::: {.key-finding}
+- Indonesia's electricity generation grew almost **fourfold**, from **98 TWh in 2000 to 372 TWh in 2024**. Coal supplied about **71% of that new generation**, raising coal's share of the mix from **34.7% to 61.5%**, while the renewable share stayed roughly flat (**20.0% to 18.1%**).
+- As a result, Indonesia now has the **most carbon-intensive electricity** of the five countries at **680 gCO2e per kWh**, ahead of the Philippines (622) and well above Vietnam (484).
+- Solar and wind remain almost absent in Indonesia (**0.49% of generation in 2024**). Over the same 2015 to 2024 period, Vietnam scaled solar and wind from **0.08% to 12.72%**, showing that rapid change is possible within the region.
+- Thailand is the only country where coal's share fell (**19.1% to 16.7%**), largely because its system runs on gas (68.3% of generation in 2024), not on renewables.
+:::
+
+## Results
+
+![](img/energy_mix_2024.png)
+
+Coal is the single largest source in four of the five countries. Indonesia's remaining generation is split between gas, hydro and other renewables (mainly geothermal and bioenergy), with almost no solar or wind.
+
+![](img/energy_indonesia_trend.png)
+
+Coal's share climbed steadily after 2010, as new coal capacity met most of the growth in demand. The renewable share did not fall because renewable output stood still; it grew more than threefold (19.6 to 67.2 TWh), but only at the same pace as total demand.
+
+![](img/energy_solar_wind.png)
+
+Vietnam's jump is the clearest regional contrast: in under a decade it went from almost no solar and wind to more than an eighth of its electricity.
+
+![](img/energy_carbon_intensity.png)
+
+Carbon intensity follows the coal share closely. Vietnam ranks lowest despite its own coal growth, because hydro, solar and wind supply over 40% of its power.
+
+## Implications
+
+For Indonesia, the data suggest that the transition challenge is less about adding renewables at all and more about adding them **faster than demand grows**. Renewable output has kept pace with demand for two decades, but not more, so their share has not moved. Vietnam's recent solar and wind build-out offers a regional benchmark of what a faster pace looks like, though its experience also came with grid-integration challenges that a fuller analysis would need to consider.
+
+## Methods in brief
+
+- **Data**: Our World in Data energy dataset (compiled from Ember and the Energy Institute Statistical Review), downloaded as a CSV and loaded into an in-memory SQLite database from R.
+- **Queries**: four SQL queries covering the 2024 electricity mix by source, Indonesia's 2000 to 2024 time series, a 2000 vs. 2024 comparison using a common table expression and a self-join, and solar plus wind shares in 2015 vs. 2024. Query results were exported as CSV tables and charted with ggplot2.
+- **Key caveat**: shares are of electricity generation, not total energy use; transport and industrial fuel use are outside this analysis. Figures for the most recent year may be revised as source data are updated.
+
+*Full SQL and R analysis available on request.*

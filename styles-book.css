@@ -904,3 +904,10 @@ body.quarto-dark main table td {
 main table th {
   background-color: var(--surface-2);
 }
+
+/* Chart thumbnails: show the whole chart instead of cropping it */
+.project-card .project-thumb.thumb-contain {
+  object-fit: contain;
+  background: #ffffff;
+  padding: 0.5rem;
+}

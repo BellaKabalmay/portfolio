@@ -1,0 +1,75 @@
+# Education Inequality in Maluku: Density, Poverty and Schooling
+
+```{=html}
+<div class="project-meta">
+  <div><span>Track</span>Data Analytics &amp; BI</div>
+  <div><span>Scope</span>11 regencies and cities, Maluku Province, Indonesia</div>
+  <div><span>Data</span>BPS 2024: schooling, poverty, population density</div>
+  <div><span>Tools</span>R (dplyr, ggplot2), regression, PCA</div>
+</div>
+
+<div class="kpi-row">
+  <div class="kpi-tile">
+    <div class="kpi-value">3.8 yrs</div>
+    <div class="kpi-label">Schooling gap<br><span>Ambon 12.2 vs. South Buru 8.5</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">0.86</div>
+    <div class="kpi-label">R² of schooling model<br><span>density + poverty, 11 districts</span></div>
+  </div>
+  <div class="kpi-tile">
+    <div class="kpi-value">82%</div>
+    <div class="kpi-label">Variation on one axis<br><span>first principal component</span></div>
+  </div>
+  <div class="kpi-tile kpi-warn">
+    <div class="kpi-value">2 of 11</div>
+    <div class="kpi-label">Districts recovered<br><span>by fixing a name mismatch</span></div>
+  </div>
+</div>
+```
+
+## Overview
+
+Growing up in Maluku, I always knew schooling was not equal across the archipelago. This project measures how unequal it is, and what explains the gap, using official 2024 statistics from Statistics Indonesia (BPS) for all 11 regencies and cities in the province.
+
+Four indicators are combined: mean years of schooling among adults (RLS, a measure of past attainment), expected years of schooling for children (HLS, a measure of future opportunity), the poverty rate, and population density. The analysis uses rank correlation, multiple regression and principal component analysis (PCA) to separate the role of poverty from the role of geography.
+
+## Key Findings
+
+::: {.key-finding}
+- Adults in **Ambon** have completed **12.2 years** of schooling on average, against **8.5 years in South Buru**, a gap of almost four years. Children in Ambon are expected to stay in school for **16.1 years**, compared with **12.3 to 12.4 years** in the Tanimbar and Aru Islands.
+- **Population density is the strongest predictor of schooling.** Together with poverty, it explains **86% of the variation in adult schooling (R² = 0.86)**, and density is the only significant term (p < 0.001). The result holds even when Ambon, the extreme outlier, is removed (R² = 0.79).
+- **Poverty matters more for children's future than for adults' past.** Poorer districts have clearly lower expected schooling (Spearman **ρ = -0.68**), while poverty shows almost no relationship with adult schooling (ρ = -0.01). Once density is controlled for, however, the poverty effect on expected schooling is no longer statistically significant (p = 0.11).
+- PCA shows that Maluku's districts lie along **one dominant gradient (82% of the variation)**, from dense, less poor, better-educated cities to sparse, poorer outer islands, rather than forming separate unrelated groups.
+:::
+
+## Results
+
+![](img/maluku_schooling_by_district.png)
+
+The two cities, Ambon and Tual, lead on both indicators. Among the regencies, Central Maluku stands out for its high expected schooling, while South Buru has the lowest adult attainment in the province.
+
+![](img/maluku_density_vs_rls.png)
+
+Adult schooling rises steadily with population density. Denser districts concentrate schools, teachers and transport links, while thinly populated island regencies face the hardest access problems.
+
+![](img/maluku_poverty_vs_hls.png)
+
+The relationship between poverty and expected schooling is clear in rank terms, but much of it overlaps with density: the least poor districts are also the most urban.
+
+![](img/maluku_pca.png)
+
+Density, adult schooling and expected schooling point in the same direction, with poverty opposite. Ambon sits far from every other district, and the outer island regencies cluster together on the opposite side.
+
+## Implications
+
+Treating Maluku as one homogeneous region would misdirect education policy. In Ambon and Tual, the challenge is mainly quality and progression to higher education. In sparse island regencies such as South Buru, Aru and Southwest Maluku, the binding constraint is physical access: distance to schools, teacher availability and inter-island transport. Poverty reduction alone is unlikely to close the gap unless access improves at the same time.
+
+## Methods in brief
+
+- **Data**: BPS Provinsi Maluku, 2024: mean years of schooling (RLS), expected years of schooling (HLS), percentage of population below the poverty line (March 2024), and population density, for all 11 regencies and cities.
+- **Data quality check**: the poverty table labels the two cities "Kota Ambon" and "Kota Tual", while the other tables use "Ambon" and "Tual". Without harmonising these names, a standard join silently drops both cities from every multivariate step and changes the conclusions (for example, the schooling model's R² falls from 0.86 to 0.61). Names were standardised before joining, and the script stops if any row is still incomplete.
+- **Analysis**: density was log-transformed because Ambon is far denser than any other district; Spearman rank correlations; OLS regression of RLS and HLS on poverty and log density, plus a standardised version to compare effect sizes; a robustness check excluding Ambon; PCA on the four standardised indicators.
+- **Key caveat**: with only 11 districts, the results describe structural patterns rather than causal effects. The HLS model in particular depends on Ambon (R² falls from 0.77 to 0.44 without it). School quality, transport costs and migration are not included.
+
+*Full R analysis available on request.*
