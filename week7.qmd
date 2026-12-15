@@ -100,4 +100,3 @@ Landsat 8's 30 m resolution produces mixed pixels in complex urban areas, and th
 - **Classifier comparison**: also trained a Random Forest classifier (100 trees) on the same training/test split; overall accuracy rose marginally to 83.5% (Kappa 0.61), but the gain came from better water-class identification, not resolved vegetation-water separability
 - **Key caveat**: only 3 classes used (urban, vegetation, water); vegetation-water confusion is the dominant error source and persists regardless of classifier choice
 
-*Full Google Earth Engine code available on request.*

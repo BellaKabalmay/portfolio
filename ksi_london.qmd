@@ -74,4 +74,3 @@ The High-High cluster in central London gives TfL a directly usable basis for pr
 
 Data sources are TfL casualty data (2024), ONS MSOA boundaries (2021), and ONS mid-2022 MSOA population estimates. The method spatially joins KSI points to MSOAs, computes incidence rate per 100,000 residents, and runs Global and Local Moran's I (LISA) with queen contiguity spatial weights. The key caveat is that the analysis is population-normalized, not exposure-normalized, since traffic volume isn't available, and the results are descriptive, not causal.
 
-*Full R Markdown analysis available on request.*

@@ -72,4 +72,3 @@ Treating Maluku as one homogeneous region would misdirect education policy. In A
 - **Analysis**: density was log-transformed because Ambon is far denser than any other district; Spearman rank correlations; OLS regression of RLS and HLS on poverty and log density, plus a standardised version to compare effect sizes; a robustness check excluding Ambon; PCA on the four standardised indicators.
 - **Key caveat**: with only 11 districts, the results describe structural patterns rather than causal effects. The HLS model in particular depends on Ambon (R² falls from 0.77 to 0.44 without it). School quality, transport costs and migration are not included.
 
-*Full R analysis available on request.*

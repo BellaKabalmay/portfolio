@@ -71,4 +71,3 @@ For Indonesia, the data suggest that the transition challenge is less about addi
 - **Queries**: four SQL queries covering the 2024 electricity mix by source, Indonesia's 2000 to 2024 time series, a 2000 vs. 2024 comparison using a common table expression and a self-join, and solar plus wind shares in 2015 vs. 2024. Query results were exported as CSV tables and charted with ggplot2.
 - **Key caveat**: shares are of electricity generation, not total energy use; transport and industrial fuel use are outside this analysis. Figures for the most recent year may be revised as source data are updated.
 
-*Full SQL and R analysis available on request.*

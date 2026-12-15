@@ -77,4 +77,3 @@ Because impervious surface drives the composition gap, reducing paved surface co
 - **Sample**: 697 census tracts, split at the median into Low-Income (n=349) and High-Income (n=348) groups
 - **Analysis**: descriptive and spatial analysis → Welch's t-test → income-stratified OLS regression → Blinder-Oaxaca twofold decomposition (Reimers weighting)
 
-*Full R/Google Earth Engine analysis code available on request.*
